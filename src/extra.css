@@ -245,3 +245,13 @@
   .chapter-picker { gap: 4px; padding-inline: 8px; }
   .chapter-picker label, .chapter-picker select { font-size: 14px; }
 }
+
+/* أسماء الفصول بالإنجليزية أولاً */
+.pill-number, .pill-name, .journey-body strong { text-align: left; }
+.journey-ar { font-size: 12px; color: var(--muted); }
+.chapter-picker select { text-align: left; }
+.journey-number { text-align: left; }
+@media (max-width: 480px) {
+  .chapter-picker { flex-direction: column; align-items: stretch; gap: 2px; }
+  .chapter-picker select { width: 100%; flex: none; font-size: 15px; }
+}

@@ -70,8 +70,8 @@ export default function Header({ activeMode, onSwitchMode, query, onQuery, activ
               <button key={c.number} onClick={() => onSelectChapter(c.number)}
                 aria-current={activeMode === "chapters" && c.number === activeChapter ? "page" : undefined}
                 className={`pill ${activeMode === "chapters" && c.number === activeChapter ? "active" : ""}`}>
-                <span className="pill-number">{`الفصل ${c.number}`}</span>
-                <span className="pill-name">{c.shortTitleAr.split(": ").slice(1).join(": ")}</span>
+                <span className="pill-number" dir="ltr">{`Chapter ${c.number}`}</span>
+                <span className="pill-name" dir="ltr">{c.titleEn.replace(/^Chapter \d+:\s*/, "")}</span>
               </button>
             ))}
           </div>

@@ -131,9 +131,9 @@ export default function HomeView({ resumePoint, onResume, onChapter, onMode }) {
             <button key={c.number} type="button" className="journey-card" onClick={() => onChapter(c.number)}>
               <span className="journey-art"><SceneArt scene={c.number} decorative /></span>
               <span className="journey-body">
-                <span className="journey-number">{`الفصل ${c.number}`}</span>
-                <strong>{c.shortTitleAr.split(": ").slice(1).join(": ")}</strong>
-                <span className="en-ui journey-en">{c.titleEn.replace(/^Chapter \d+:\s*/, "")}</span>
+                <span className="journey-number en-ui" dir="ltr">{`Chapter ${c.number}`}</span>
+                <strong className="en-ui" dir="ltr">{c.titleEn.replace(/^Chapter \d+:\s*/, "")}</strong>
+                <span className="journey-ar">{c.shortTitleAr.split(": ").slice(1).join(": ")}</span>
               </span>
             </button>
           ))}

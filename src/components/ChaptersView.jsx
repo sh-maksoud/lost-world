@@ -37,10 +37,10 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
       <div className="stack-lg">
         <div className="chapter-picker">
           <label htmlFor="chapterSelect">📚 اختر الفصل:</label>
-          <select id="chapterSelect" value={ch.number}
+          <select id="chapterSelect" dir="ltr" value={ch.number}
             onChange={(e) => onSelectChapter(Number(e.target.value))}>
             {CHAPTERS.map((c) => (
-              <option key={c.number} value={c.number}>{`${c.number}. ${c.shortTitleAr.split(": ").slice(1).join(": ")}`}</option>
+              <option key={c.number} value={c.number}>{`${c.number}. ${c.titleEn.replace(/^Chapter \d+:\s*/, "")}`}</option>
             ))}
           </select>
         </div>
@@ -50,8 +50,8 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
           <div className="hero-top">
             <div>
               <span className="eyebrow">النص الكامل والترجمة والشرح والنطق</span>
-              <h2 className="hero-title">{ch.shortTitleAr}</h2>
-              <p className="en-ui hero-subtitle">{ch.titleEn}</p>
+              <h2 className="en-ui hero-title" dir="ltr">{ch.titleEn}</h2>
+              <p className="hero-subtitle">{ch.shortTitleAr}</p>
               <button type="button" className="link-btn about-link" onClick={onAbout}>
                 📖 عن الرواية والمؤلف
               </button>
