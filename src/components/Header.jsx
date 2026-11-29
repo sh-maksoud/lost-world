@@ -15,9 +15,7 @@ export default function Header({ activeMode, onSwitchMode, query, onQuery, activ
     <header className="sidebar">
       <div className="sidebar-inner">
           <div className="brand">
-            <div className="logo">
-              LW
-            </div>
+            <img className="brand-logo" src="/logo.svg" alt="" width="56" height="56" />
             <div>
               <h1 className="brand-title">
                 العالم المفقود
