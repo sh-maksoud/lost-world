@@ -1,3 +1,4 @@
+
 export const NOVEL_SUMMATIVE_QUESTIONS = [
   {
     id: "1.1",
@@ -87,8 +88,8 @@ export const NOVEL_SUMMATIVE_QUESTIONS = [
     id: "1.13",
     qEn: "1.13 Evaluate the explorers’ decision to become involved in the conflict between the Accala and the ape-men. Was their involvement justified? Explain your judgment.",
     qAr: "1.13 قوّم قرار المستكشفين الانخراط في الصراع بين «أكالا» ورجال القردة. هل كان تدخلهم مبرراً؟ وضّح حكمك.",
-    modelEn: "Their involvement was justified as self-defense and gratitude: the ape-men had captured them and hunted Accala prisoners cruelly, while the Accala provided refuge and alliance after the rescue.",
-    modelAr: "كان تدخلهم مبرراً كدفاع عن النفس وعرفاناً بالجميل؛ فقد أسرهم رجال القردة وطاردوا أسرى أكالا بقسوة، بينما وفر «أكالا» المأوى والتحالف بعد الإنقاذ."
+    modelEn: "Their involvement was justified as self-defense and gratitude: the ape-men had captured members of the team and treated Accala prisoners cruelly, while the Accala provided refuge and alliance after the rescue.",
+    modelAr: "كان تدخلهم مبرراً كدفاع عن النفس وعرفاناً بالجميل؛ فقد أسر رجال القردة أفراداً من الفريق وعاملوا أسرى «أكالا» بقسوة، بينما وفر «أكالا» المأوى والتحالف بعد الإنقاذ."
   },
   {
     id: "1.14",
@@ -105,4 +106,3 @@ export const NOVEL_SUMMATIVE_QUESTIONS = [
     modelAr: "كان بلا شك الدليل الأكثر إثارة وإقناعاً فوريّاً في وجه التشكيك المتجذر، لكن إطلاق مفترس حي من عصور ما قبل التاريخ في قاعة مكتظة وليل المدينة كان غير مسؤول وخطيراً."
   }
 ];
-

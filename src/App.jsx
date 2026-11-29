@@ -10,8 +10,10 @@ import TermsView from "./components/TermsView.jsx";
 import StudyTools from "./components/StudyTools.jsx";
 import ScrollHelpers from "./components/ScrollHelpers.jsx";
 import AboutAuthor from "./components/AboutAuthor.jsx";
+import AboutTitle from "./components/AboutTitle.jsx";
 import WordTranslator from "./components/WordTranslator.jsx";
 import VoicePicker from "./components/VoicePicker.jsx";
+import AboutNovel from "./components/AboutNovel.jsx";
 
 export default function App() {
   const [state, update] = useAppState();
@@ -104,6 +106,8 @@ export default function App() {
         <main className="container main" style={{ zoom: state.fontScale || 1 }}>
           <StudyTools state={state} update={update} resumePoint={resumePoint} onResume={resume} />
           <VoicePicker speakText={speech.speakText} />
+          {state.activeMode === "chapters" && <AboutNovel />}
+          {state.activeMode === "chapters" && <AboutTitle />}
           {state.activeMode === "chapters" && <AboutAuthor />}
           <SearchResults query={query} onSelect={openResult} onClose={() => setQuery("")} />
           {state.activeMode === "chapters" && (
@@ -118,7 +122,7 @@ export default function App() {
 
         <footer className="footer">
           <p>
-            منصة «العالم المفقود — The Lost World» للصف الحادي عشر / الأول الثانوي — إعداد ومراجعة تعليمية متكاملة للرواية المقررة.
+            منصة «العالم المفقود — The Lost World» للصف الحادي عشر / الثاني الثانوي — إعداد ومراجعة تعليمية متكاملة للرواية المقررة.
           </p>
         </footer>
       </div>

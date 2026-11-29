@@ -1,3 +1,4 @@
+
 import { KEY_TERMS } from "../data/keyTerms.js";
 import ViewIntro from "./ViewIntro.jsx";
 
@@ -6,7 +7,7 @@ export default function TermsView({ speakText }) {
     <section className="stack-lg">
       <ViewIntro
         title="المصطلحات الأساسية في الرواية — Key Terms Glossary"
-        text="قائمة شاملة بجميع المصطلحات العلمية والأدبية الواردة في المقرر مع التعريف الإنجليزي الدقيق، الترجمة العربية، النطق الصوتي، ومثال تطبيقي من أحداث القصة."
+        text="قائمة بأهم المصطلحات العلمية والأدبية في الرواية مع التعريف الإنجليزي الدقيق، الترجمة العربية، النطق الصوتي، ومثال تطبيقي من أحداث القصة."
       />
       <div className="terms-grid">
         {KEY_TERMS.map((t) => (

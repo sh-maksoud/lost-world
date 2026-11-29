@@ -1,7 +1,10 @@
+
 import { CHAPTERS } from "../data/chapters.js";
 import { isSpeechSupported } from "../hooks/useSpeech.js";
 import QuestionCard from "./QuestionCard.jsx";
 import VocabNotebook from "./VocabNotebook.jsx";
+import ExtraQuestions from "./ExtraQuestions.jsx";
+import ChapterReview from "./ChapterReview.jsx";
 
 const DISPLAY_MODES = [
   ["side-by-side", "إنجليزي + عربي معاً"],
@@ -87,14 +90,10 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
               <div className="para-head">
                 <span className="para-number">{`فقرة ${idx + 1} من ${ch.paragraphs.length}`}</span>
                 <div className="row">
-                  {/* <button onClick={() => speakText(p.en, idx)} title="استمع للفقرة بالإنجليزية"
-                    className="btn btn-sm btn-amber">
-                    🔊 استماع للفقرة
-                  </button> */}
                   <button onClick={() => (speakingIdx === idx ? stopSpeech() : speakText(p.en, idx))}
-  className={`btn btn-sm ${speakingIdx === idx ? "btn-stop" : "btn-amber"}`}>
-  {speakingIdx === idx ? "⏹ إيقاف" : "🔊 استماع للفقرة"}
-</button>
+                    className={`btn btn-sm ${speakingIdx === idx ? "btn-stop" : "btn-amber"}`}>
+                    {speakingIdx === idx ? "⏹ إيقاف" : "🔊 استماع للفقرة"}
+                  </button>
                 </div>
               </div>
               <div className={`para-grid ${mode === "side-by-side" ? "two-columns" : ""}`}>
@@ -140,6 +139,7 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
             </div>
           </div>
         )}
+            <ChapterReview chapter={ch.number} speakText={speakText} />
           </div>
         )}
 
@@ -179,6 +179,8 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
         </div>
           </div>
         )}
+
+        {section === "questions" && <ExtraQuestions chapter={ch.number} state={state} update={update} />}
 
         <div className="chapter-nav">
           <button onClick={() => onSelectChapter(Math.max(1, ch.number - 1))} disabled={ch.number === 1}

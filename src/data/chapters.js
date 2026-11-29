@@ -1,3 +1,4 @@
+
 export const CHAPTERS = [
   {
     number: 1,
@@ -123,7 +124,14 @@ export const CHAPTERS = [
       { word: "courage", ipa: "/ˈkʌr.ɪdʒ/", meaningAr: "شجاعة / إقدام" },
       { word: "zoologist", ipa: "/zuːˈɒl.ə.dʒɪst/", meaningAr: "عالم حيوان" },
       { word: "deception", ipa: "/dɪˈsep.ʃən/", meaningAr: "خداع / مواربة" },
-      { word: "aggressive", ipa: "/əˈɡres.ɪv/", meaningAr: "هجومي / حاد الطبع" }
+      { word: "aggressive", ipa: "/əˈɡres.ɪv/", meaningAr: "هجومي / حاد الطبع" },
+      { word: "admire", ipa: "/ədˈmaɪər/", meaningAr: "يُعجب بـ / يقدّر" },
+      { word: "unknown", ipa: "/ˌʌnˈnoʊn/", meaningAr: "المجهول" },
+      { word: "assignment", ipa: "/əˈsaɪn.mənt/", meaningAr: "مهمة / تكليف صحفي" },
+      { word: "extraordinary", ipa: "/ɪkˈstrɔːr.dən.er.i/", meaningAr: "غير عادي / استثنائي" },
+      { word: "evidence", ipa: "/ˈev.ɪ.dəns/", meaningAr: "دليل / أدلة" },
+      { word: "pretend", ipa: "/prɪˈtend/", meaningAr: "يتظاهر" },
+      { word: "appointment", ipa: "/əˈpɔɪnt.mənt/", meaningAr: "موعد" }
     ],
     summative: [
       {
@@ -187,8 +195,8 @@ export const CHAPTERS = [
         justifyAr: "ليس بعد؛ فمالون متلهف وجريء، لكنه غير مستعد حقاً لمغامرة جدية بنهاية الفصل الأول.",
         reasoningEn: "Real adventure requires preparation, honesty, and resilience, whereas Malone relies on bluffing and lacks scientific knowledge when facing a formidable figure like Challenger.",
         reasoningAr: "تتطلب المغامرة الحقيقية استعداداً وصدقاً وصلابة، بينما يعتمد مالون على التمويه ويفتقر إلى المعرفة العلمية عند مواجهة شخصية هائلة كتشالنجر.",
-        evidenceEn: "With Tarp Henry, Malone admits he barely understands the technical language in Challenger's paper yet copies a complex sentence anyway; then he walks into Challenger's study feeling 'sooner than I expected' adventure has arrived.",
-        evidenceAr: "يعترف مالون لتارب هنري بأنه بالكاد يفهم اللغة التقنية في بحث تشالنجر ومع ذلك ينسخ جملة معقدة؛ ثم يدخل مكتب تشالنجر شاعراً بأن المغامرة جاءت «أسرع مما كنت أتوقع»."
+        evidenceEn: "Tarp Henry finds Challenger's latest scientific paper; Malone barely understands it, yet copies a complicated sentence into a letter in which he pretends to be a student, and Henry warns him that he is taking a risk.",
+        evidenceAr: "يعثر تارب هنري على أحدث بحث علمي لتشالنجر؛ ومالون بالكاد يفهمه، ومع ذلك ينسخ منه جملة معقدة في رسالة يتظاهر فيها بأنه طالب، فيحذّره هنري من أنه يخاطر."
       }
     ]
   },
@@ -390,13 +398,20 @@ export const CHAPTERS = [
         ar: "كنت أريد مغامرة عظيمة، والآن عرفت أين يمكن أن تبدأ."
       }
     ],
-    explanationAr: "ينكشف السجال العلمي والعرين في الفصل الثاني عندما يفضح تشالنجر جهل مالون بالبحث العلمي، فيعترف مالون بهويته الصحفية. يندلع عراك ينتهي بهما خارج الباب أمام شرطي، لكن مالون يرفض تحرير شكوى معترفاً بخداعه، مما يكسبـه احترام تشالنجر. في المكتب يعرض تشالنجر دفتر رسوم المستكشف الراحل مابل وايت الذي يصور هضبة بصخور حمراء وحيواناً يشبه الستيغوصور، إلى جانب صورة تالفة وعظمة جناح تشير إلى بتيروداكتيل، مفسراً بقاء هذه الكائنات بعزلة الهضبة الطويلة، ليتحول شك مالون تدريجياً إلى قناعة وإعجاب بصلابة يقين تشالنجر.",
+    explanationAr: "يبدأ الفصل الثاني بمواجهة حادة، إذ يكشف تشالنجر ضعف معرفة مالون العلمية، فيعترف مالون بهويته الصحفية. يندلع عراك ينتهي بهما خارج الباب أمام شرطي، لكن مالون يرفض تحرير شكوى معترفاً بخداعه، مما يكسبه احترام تشالنجر. في المكتب يعرض تشالنجر دفتر رسوم المستكشف الراحل مابل وايت الذي يصور هضبة بصخور حمراء وحيواناً يشبه الستيغوصور، إلى جانب صورة تالفة وعظمة جناح تشير إلى بتيروداكتيل، مفسراً بقاء هذه الكائنات بعزلة الهضبة الطويلة، ليتحول شك مالون تدريجياً إلى قناعة وإعجاب بصلابة يقين تشالنجر.",
     vocabNotes: [
       { word: "hesitate", ipa: "/ˈhez.ɪ.teɪt/", meaningAr: "يتردد" },
       { word: "sketchbook", ipa: "/ˈsketʃ.bʊk/", meaningAr: "دفتر رسوم / اسكتش" },
       { word: "membrane", ipa: "/ˈmem.breɪn/", meaningAr: "غشاء" },
       { word: "isolation", ipa: "/ˌaɪ.səˈleɪ.ʃən/", meaningAr: "عزلة / انعزال" },
-      { word: "skepticism", ipa: "/ˈskep.tɪ.sɪ.zəm/", meaningAr: "شك / ارتياب" }
+      { word: "skepticism", ipa: "/ˈskep.tɪ.sɪ.zəm/", meaningAr: "شك / ارتياب" },
+      { word: "pterodactyl", ipa: "/ˌter.əˈdæk.tɪl/", meaningAr: "بتيروداكتيل (زاحف طائر)" },
+      { word: "stegosaurus", ipa: "/ˌsteɡ.əˈsɔːr.əs/", meaningAr: "ديناصور ستيغوصور" },
+      { word: "cliff", ipa: "/klɪf/", meaningAr: "جرف / منحدر صخري" },
+      { word: "remote", ipa: "/rɪˈmoʊt/", meaningAr: "ناءٍ / بعيد" },
+      { word: "hardship", ipa: "/ˈhɑːrd.ʃɪp/", meaningAr: "مشقة شديدة" },
+      { word: "barrier", ipa: "/ˈbær.i.ər/", meaningAr: "حاجز" },
+      { word: "reptile", ipa: "/ˈrep.taɪl/", meaningAr: "حيوان زاحف" }
     ],
     summative: [
       {
@@ -655,7 +670,14 @@ export const CHAPTERS = [
       { word: "volunteer", ipa: "/ˌvɒl.ənˈtɪər/", meaningAr: "يتطوع / متطوع" },
       { word: "skeptical", ipa: "/ˈskep.tɪ.kəl/", meaningAr: "متشكك / مرتاب" },
       { word: "loyal", ipa: "/ˈlɔɪ.əl/", meaningAr: "مخلص / وفيّ" },
-      { word: "secretly", ipa: "/ˈsiː.krət.li/", meaningAr: "سراً / في الخفاء" }
+      { word: "secretly", ipa: "/ˈsiː.krət.li/", meaningAr: "سراً / في الخفاء" },
+      { word: "committee", ipa: "/kəˈmɪt.i/", meaningAr: "لجنة" },
+      { word: "companion", ipa: "/kəmˈpæn.jən/", meaningAr: "رفيق" },
+      { word: "envelope", ipa: "/ˈen.və.loʊp/", meaningAr: "ظرف" },
+      { word: "equipment", ipa: "/ɪˈkwɪp.mənt/", meaningAr: "معدّات" },
+      { word: "trophy", ipa: "/ˈtroʊ.fi/", meaningAr: "تذكار صيد / كأس" },
+      { word: "investigate", ipa: "/ɪnˈves.tə.ɡeɪt/", meaningAr: "يتحقق / يستقصي" },
+      { word: "dispute", ipa: "/dɪˈspjuːt/", meaningAr: "نزاع / خلاف" }
     ],
     summative: [
       {
@@ -950,7 +972,14 @@ export const CHAPTERS = [
       { word: "chasm", ipa: "/ˈkæz.əm/", meaningAr: "هوة / فجوة سحيقة" },
       { word: "betrayal", ipa: "/bɪˈtreɪ.əl/", meaningAr: "خيانة / غدر" },
       { word: "trapped", ipa: "/træpt/", meaningAr: "محاصر / عالق" },
-      { word: "plateau", ipa: "/plæˈtoʊ/", meaningAr: "هضبة" }
+      { word: "plateau", ipa: "/plæˈtoʊ/", meaningAr: "هضبة" },
+      { word: "rapids", ipa: "/ˈræp.ɪdz/", meaningAr: "منحدرات مائية سريعة" },
+      { word: "canoe", ipa: "/kəˈnuː/", meaningAr: "زورق صغير" },
+      { word: "bamboo", ipa: "/bæmˈbuː/", meaningAr: "خيزران" },
+      { word: "summit", ipa: "/ˈsʌm.ɪt/", meaningAr: "قمة" },
+      { word: "hatred", ipa: "/ˈheɪ.trɪd/", meaningAr: "كراهية" },
+      { word: "ridge", ipa: "/rɪdʒ/", meaningAr: "حافة جبلية مرتفعة" },
+      { word: "loyal", ipa: "/ˈlɔɪ.əl/", meaningAr: "مخلص / وفيّ" }
     ],
     summative: [
       {
@@ -1006,8 +1035,8 @@ export const CHAPTERS = [
         qAr: "2. هل تساعد أفعال لورد جون السابقة في تفسير خيانة غوميز؟",
         justifyEn: "Yes, Lord John's past actions explain Gomez's motive for betrayal, though they do not justify trapping innocent companions.",
         justifyAr: "نعم، تفسر أفعال لورد جون السابقة دافع غوميز للخيانة، وإن لم تبرر حصار رفقاء أبرياء.",
-        reasoningEn: "Ending Pedro Lopez's rubber-trading control and causing his death created a personal blood feud that Gomez carried into the expedition.",
-        reasoningAr: "إنهاء سيطرة بيدرو لوبيز على تجارة المطاط والتسبب في مقتله خلق ثأراً شخصياً حمله غوميز معه إلى البعثة.",
+        reasoningEn: "Ending Pedro Lopez's influence, and, according to Gomez, killing him, created a personal desire for revenge that Gomez carried into the expedition.",
+        reasoningAr: "إنهاء نفوذ بيدرو لوبيز، وقتله بحسب قول غوميز، خلق رغبة شخصية في الثأر حملها غوميز معه إلى البعثة.",
         evidenceEn: "Lord John tells Malone about clashing with rubber trader Pedro Lopez, and Gomez later shouts from the rock tower that Pedro Lopez was his brother whom Lord John killed.",
         evidenceAr: "يخبر لورد جون مالون عن صدامه مع تاجر المطاط بيدرو لوبيز، ثم يصرخ غوميز لاحقاً من البرج الصخري بأن بيدرو لوبيز كان أخاه الذي قتله لورد جون."
       }
@@ -1213,7 +1242,14 @@ export const CHAPTERS = [
       { word: "carnivorous", ipa: "/kɑːrˈnɪv.ər.əs/", meaningAr: "آكل للحوم / لاحم" },
       { word: "swampy", ipa: "/ˈswɒm.pi/", meaningAr: "مستنقعي / موحل" },
       { word: "classify", ipa: "/ˈklæs.ɪ.faɪ/", meaningAr: "يصنّف / يبوّب" },
-      { word: "glade", ipa: "/ɡleɪd/", meaningAr: "مرج / فسحة في الغابة" }
+      { word: "glade", ipa: "/ɡleɪd/", meaningAr: "مرج / فسحة في الغابة" },
+      { word: "swamp", ipa: "/swɑːmp/", meaningAr: "مستنقع" },
+      { word: "survival", ipa: "/sərˈvaɪ.vəl/", meaningAr: "البقاء / النجاة" },
+      { word: "supplies", ipa: "/səˈplaɪz/", meaningAr: "مؤن / إمدادات" },
+      { word: "nesting", ipa: "/ˈnes.tɪŋ/", meaningAr: "بناء الأعشاش / التعشيش" },
+      { word: "footprint", ipa: "/ˈfʊt.prɪnt/", meaningAr: "أثر قدم" },
+      { word: "theory", ipa: "/ˈθɪr.i/", meaningAr: "نظرية" },
+      { word: "shelter", ipa: "/ˈʃel.tər/", meaningAr: "مأوى" }
     ],
     summative: [
       {
@@ -1231,8 +1267,8 @@ export const CHAPTERS = [
       {
         qEn: "3. Explain what the damaged supplies at Fort Challenger suggest about another danger on the plateau.",
         qAr: "3. اشرح ما توحي به الإمدادات المتضررة في «حصن تشالنجر» حول خطر آخر على الهضبة.",
-        modelEn: "Crushed food tins, a broken ammunition box, and scattered gear with no broken thorn wall suggest a strong, intelligent creature that entered from above via an overhanging branch.",
-        modelAr: "توحي علب الطعام المسحوقة وصندوق الذخيرة المكسور والمعدات المبعثرة دون كسر السياج الشوكي بوجود كائن قوي وذكاء دخل من الأعلى عبر فرع متدلٍ."
+        modelEn: "Crushed food tins, a broken ammunition box, and scattered gear with no broken thorn wall suggest a strong, intelligent creature that could possibly have entered from above by an overhanging branch.",
+        modelAr: "توحي علب الطعام المسحوقة وصندوق الذخيرة المكسور والمعدات المبعثرة دون كسر السياج الشوكي بوجود كائن قوي وذكي ربما دخل من الأعلى عبر فرع متدلٍ."
       },
       {
         qEn: "4. Analyze how Summerlee’s reaction to the prehistoric animals shows a change in his role as the expedition’s skeptic.",
@@ -1249,8 +1285,8 @@ export const CHAPTERS = [
       {
         qEn: "6. Analyze the contrast between the scientists’ excitement and Lord John’s practical response during the pterodactyl encounter.",
         qAr: "6. حلل التباين بين حماس العالمين واستجابة لورد جون العملية خلال مواجهة البتيروداكتيل.",
-        modelEn: "Challenger and Summerlee whisper about scientific features and still call the creatures 'remarkable' even while bleeding, whereas Lord John watches beaks and eyes, warns them to run, and fires his rifle to save them.",
-        modelAr: "يتناجى تشالنجر وسمرلي حول الخصائص العلمية ويصفانها بأنها «مدهشة» حتى وهما ينزفان، بينما يراقب لورد جون المناقير والعيون ويأمر بالركض ويطلق النار لإنقاذهم."
+        modelEn: "Challenger and Summerlee whisper excitedly about scientific features, and after the attack Summerlee, although bleeding, still says 'Remarkable', whereas Lord John watches beaks and eyes, warns them to run, and fires his rifle to save them.",
+        modelAr: "يتهامس تشالنجر وسمرلي بحماس حول الخصائص العلمية، وبعد الهجوم يقول سمرلي «مدهش» رغم أنه ينزف، بينما يراقب لورد جون المناقير والعيون ويأمر بالركض ويطلق النار لإنقاذهم."
       },
       {
         qEn: "7. Evaluate the explorers’ decision to continue studying the plateau while they are trapped instead of focusing only on escape.",
@@ -1262,7 +1298,7 @@ export const CHAPTERS = [
         qEn: "8. Evaluate their decision to approach the pterodactyl rookery. Were they careful enough for the level of danger? Explain.",
         qAr: "8. قوّم قرارهم الاقتراب من مستعمرة البتيروداكتيل. هل كانوا حذرين بما يكفي لمستوى الخطر؟ وضّح.",
         modelEn: "They crawled forward quietly to observe, which showed initial caution, yet approaching a crowded nesting ground of sharp-beaked prehistoric flyers without an immediate safe retreat plan proved overly hazardous.",
-        modelAr: "زحفوا بهدوء للمراقبة مما أظهر حذراً أولياً، لكن الاقتراب من موقع تعشيش مزدحم لطيريات ذات مناقير حادة دون خطة تراجع آمنة فورية أثبت خطورة بالغة."
+        modelAr: "زحفوا بهدوء للمراقبة مما أظهر حذراً أولياً، لكن الاقتراب من موقع تعشيش مزدحم لزواحف طائرة ذات مناقير حادة دون خطة تراجع آمنة فورية أثبت خطورة بالغة."
       }
     ],
     jre: [
@@ -1283,8 +1319,8 @@ export const CHAPTERS = [
         justifyAr: "يظهر الفضول العلمي كقوة ذات حدين: قوة للاكتشاف، لكنه خطر عندما لا يضبطه الحذر.",
         reasoningEn: "Scientific curiosity drives breakthrough observations and classification, yet focusing solely on specimens can distract from immediate threats.",
         reasoningAr: "يدفع الفضول العلمي إلى ملاحظات وتصنيفات رائدة، لكن التركيز على العينات وحدها قد يلهي عن التهديدات المباشرة.",
-        evidenceEn: "Studying the pterodactyl swamp yields major scientific insights, yet the scientists' absorption amidst snapping beaks nearly costs lives until Lord John intervenes.",
-        evidenceAr: "تثمر دراسة مستنقع البتيروداكتيل رؤى علمية كبرى، لكن انشغال العالمين وسط المناقير المطبقة يكاد يكلّفهم حياتهم حتى يتدخل لورد جون."
+        evidenceEn: "Studying the pterodactyl swamp yields major scientific insights, yet approaching the swamp ends in a mass attack by the creatures until Lord John fires his rifle.",
+        evidenceAr: "تثمر دراسة مستنقع البتيروداكتيل رؤى علمية كبرى، لكن الاقتراب من المستنقع ينتهي بهجوم جماعي من هذه المخلوقات حتى يطلق لورد جون النار."
       }
     ]
   },
@@ -1504,14 +1540,21 @@ export const CHAPTERS = [
       { word: "pit", ipa: "/pɪt/", meaningAr: "حفرة عميقة" },
       { word: "captured", ipa: "/ˈkæp.tʃərd/", meaningAr: "مأسور / مقبوض عليه" },
       { word: "ape-men", ipa: "/ˈeɪp.men/", meaningAr: "رجال القردة" },
-      { word: "rescue", ipa: "/ˈres.kjuː/", meaningAr: "ينقذ / إنقاذ" }
+      { word: "rescue", ipa: "/ˈres.kjuː/", meaningAr: "ينقذ / إنقاذ" },
+      { word: "restless", ipa: "/ˈrest.ləs/", meaningAr: "متململ / لا يستطيع الهدوء" },
+      { word: "stakes", ipa: "/steɪks/", meaningAr: "أوتاد حادة" },
+      { word: "trap", ipa: "/træp/", meaningAr: "فخ" },
+      { word: "disappear", ipa: "/ˌdɪs.əˈpɪr/", meaningAr: "يختفي" },
+      { word: "overwhelm", ipa: "/ˌoʊ.vərˈwelm/", meaningAr: "يتغلب على / يطغى على" },
+      { word: "cartridges", ipa: "/ˈkɑːr.trɪ.dʒɪz/", meaningAr: "طلقات / خراطيش" },
+      { word: "childish", ipa: "/ˈtʃaɪl.dɪʃ/", meaningAr: "طفولي" }
     ],
     summative: [
       {
         qEn: "1. Explain why Malone decides to leave Fort Challenger alone at night.",
         qAr: "1. اشرح لماذا يقرر مالون مغادرة «حصن تشالنجر» وحده ليلاً.",
         modelEn: "After mapping the plateau and naming Lake Gladys, Malone feels restless and driven by pride to prove he can do more than take notes and draw maps, while also wanting to investigate signs of human life near the far side of the lake.",
-        modelAr: "بعد رسم خريطة الهضبة وتسمية بحيرة غلاديس، يشعر مالون بالقلق ويدفعه الكبرياء لإثبات أنه قادر على تقديم أكثر من الملاحظات والخرائط، إلى جانب رغبته في فحص آثار الحياة البشرية قرب الجانب البعيد من البحيرة."
+        modelAr: "بعد رسم خريطة الهضبة وتسمية بحيرة غلاديس، يشعر مالون بالتململ ويدفعه الكبرياء لإثبات أنه قادر على تقديم أكثر من الملاحظات والخرائط، إلى جانب رغبته في فحص آثار الحياة البشرية قرب الجانب البعيد من البحيرة."
       },
       {
         qEn: "2. How does the deep pit give Malone evidence that humans live on the plateau?",
@@ -1564,8 +1607,8 @@ export const CHAPTERS = [
         justifyAr: "نعم، أصبح مالون أكثر نضجاً بشكل ملحوظ بحلول نهاية الفصل السادس.",
         reasoningEn: "He recognizes his earlier solo walk as childish pride and embraces responsibility and solidarity to rescue endangered companions.",
         reasoningAr: "يدرك أن سيره الفردي السابق كان كبرياءً طفولياً، ويتبنى المسؤولية والتضامن لإنقاذ رفاقه المهددين.",
-        evidenceEn: "At the start he sneaks out alone out of pride, but after hearing of the captures he calls his solo trip childish and tells Lord John, 'Lead the way' to rescue them.",
-        evidenceAr: "في البداية يتسلل وحده بدافع الكبرياء، لكنه بعد سماع نبأ الأسر يصف رحلته الفردية بالطفولية ويقول للورد جون: «تقدّم الطريق» لإنقاذهم."
+        evidenceEn: "At the start he sneaks out alone out of pride, but after hearing of the captures he now sees his solo trip as childish and tells Lord John, 'Lead the way' to rescue them.",
+        evidenceAr: "في البداية يتسلل وحده بدافع الكبرياء، لكنه بعد سماع نبأ الأسر يرى أن رحلته الفردية كانت طفولية ويقول للورد جون: «قُدِ الطريق» لإنقاذهم."
       },
       {
         qEn: "2. Does the chapter support the idea that real courage means helping others rather than proving yourself?",
@@ -1787,14 +1830,21 @@ export const CHAPTERS = [
       { word: "retreat", ipa: "/rɪˈtriːt/", meaningAr: "تراجع / انسحاب" },
       { word: "gestures", ipa: "/ˈdʒes.tʃərz/", meaningAr: "إيماءات / إشارات" },
       { word: "defensible", ipa: "/dɪˈfen.sə.bəl/", meaningAr: "قابل للدفاع عنه / منيع" },
-      { word: "council", ipa: "/ˈkaʊn.səl/", meaningAr: "مجلس / اجتماع تشاوري" }
+      { word: "council", ipa: "/ˈkaʊn.səl/", meaningAr: "مجلس / اجتماع تشاوري" },
+      { word: "prisoner", ipa: "/ˈprɪz.ən.ər/", meaningAr: "أسير" },
+      { word: "settlement", ipa: "/ˈset.əl.mənt/", meaningAr: "مستوطنة" },
+      { word: "confusion", ipa: "/kənˈfjuː.ʒən/", meaningAr: "ارتباك" },
+      { word: "debt", ipa: "/det/", meaningAr: "دَين / جميل" },
+      { word: "authority", ipa: "/əˈθɔːr.ə.t̬i/", meaningAr: "سلطة / هيبة" },
+      { word: "cruel", ipa: "/ˈkruː.əl/", meaningAr: "قاسٍ" },
+      { word: "shelter", ipa: "/ˈʃel.tər/", meaningAr: "مأوى" }
     ],
     summative: [
       {
         qEn: "1. Explain how Lord John and Malone rescue Summerlee, Challenger, and the Accala prisoners.",
         qAr: "1. اشرح كيف ينقذ لورد جون ومالون سمرلي وتشالنجر وأسرى قبيلة «أكالا».",
-        modelEn: "As prisoners are being thrown off the cliff, Lord John shoots the ape chief and both men fire rifles into the crowd, creating panic among the ape-men. While Lord John covers the retreat with accurate shots, Malone and Challenger help Summerlee escape with the remaining prisoners.",
-        modelAr: "بينما يُلقى الأسرى من الجرف، يطلق لورد جون النار على زعيم القردة ويطلق الرجلان النار بالبنادق وسط الجمع مثيرين الذعر بين رجال القردة؛ وبينما يغطي لورد جون الانسحاب بإطلاق النار الدقيق، يساعد مالون وتشالنجر سمرلي على الفرار مع بقية الأسرى."
+        modelEn: "As prisoners are being thrown off the cliff, Lord John shoots the ape chief and Malone fires at the guards holding Summerlee. As Lord John fires again, confusion spreads among the ape-men. While Lord John covers the retreat with accurate shots, Malone and Challenger help Summerlee escape with the remaining prisoners.",
+        modelAr: "بينما يُلقى الأسرى من الجرف، يطلق لورد جون النار على زعيم القردة ويطلق مالون النار على الحراس الممسكين بسمرلي، ثم يطلق لورد جون النار مجدداً فينتشر الارتباك بين رجال القردة؛ وبينما يغطي لورد جون الانسحاب بإطلاق النار الدقيق، يساعد مالون وتشالنجر سمرلي على الفرار مع بقية الأسرى."
       },
       {
         qEn: "2. Explain who the Accala are and what conflict has existed between them and the ape-men.",
@@ -1845,8 +1895,8 @@ export const CHAPTERS = [
         qAr: "1. هل يحق للمستكشفين مساندة «أكالا» ضد رجال القردة؟",
         justifyEn: "Yes, supporting the Accala in self-defense and mutual protection is right under the circumstances.",
         justifyAr: "نعم، مساندة «أكالا» في الدفاع عن النفس والحماية المتبادلة أمر صائب في ظل هذه الظروف.",
-        reasoningEn: "The ape-men are actively hunting the explorers and cruelly executing prisoners, while the Accala rescued and sheltered the stranded team.",
-        reasoningAr: "رجال القردة يطاردون المستكشفين فعلياً ويعدمون الأسرى بقسوة، بينما أنقذ «أكالا» الفريق العالق وآووه.",
+        reasoningEn: "The ape-men are actively hunting the explorers and cruelly executing prisoners, while the Accala, whom the explorers helped to rescue, offered the stranded team shelter.",
+        reasoningAr: "رجال القردة يطاردون المستكشفين فعلياً ويعدمون الأسرى بقسوة، بينما قدّم «أكالا»، الذين ساعد المستكشفون في إنقاذهم، المأوى للفريق العالق.",
         evidenceEn: "The ape-men throw prisoners onto sharp bamboo stakes and already know the old camp, whereas the Accala ferry the explorers across Lake Gladys and shelter them in cliff caves.",
         evidenceAr: "يلقي رجال القردة الأسرى على أوتاد الخيزران الحادة ويعرفون المعسكر القديم، بينما ينقل «أكالا» المستكشفين عبر بحيرة غلاديس ويؤوونهم في كهوف الجروف."
       },
@@ -2046,7 +2096,14 @@ export const CHAPTERS = [
       { word: "allies", ipa: "/ˈæl.aɪz/", meaningAr: "حلفاء" },
       { word: "sympathy", ipa: "/ˈsɪm.pə.θi/", meaningAr: "تعاطف / شفقة" },
       { word: "earthquake", ipa: "/ˈɜːrθ.kweɪk/", meaningAr: "زلزال" },
-      { word: "secret", ipa: "/ˈsiː.krət/", meaningAr: "سرّ / خفي" }
+      { word: "secret", ipa: "/ˈsiː.krət/", meaningAr: "سرّ / خفي" },
+      { word: "warrior", ipa: "/ˈwɔːr.i.ər/", meaningAr: "محارب" },
+      { word: "resistance", ipa: "/rɪˈzɪs.təns/", meaningAr: "مقاومة" },
+      { word: "herd", ipa: "/hɝːd/", meaningAr: "قطيع" },
+      { word: "specimen", ipa: "/ˈspes.ə.mɪn/", meaningAr: "عيّنة" },
+      { word: "predator", ipa: "/ˈpred.ə.t̬ər/", meaningAr: "حيوان مفترس" },
+      { word: "protector", ipa: "/prəˈtek.tər/", meaningAr: "حامٍ" },
+      { word: "refuse", ipa: "/rɪˈfjuːz/", meaningAr: "يرفض" }
     ],
     summative: [
       {
@@ -2325,7 +2382,14 @@ export const CHAPTERS = [
       { word: "descent", ipa: "/dɪˈsent/", meaningAr: "هبوط / نزول" },
       { word: "passage", ipa: "/ˈpæs.ɪdʒ/", meaningAr: "ممر / طريق" },
       { word: "collapse", ipa: "/kəˈlæps/", meaningAr: "ينهار / انهيار" },
-      { word: "rescue party", ipa: "/ˈres.kjuː ˌpɑːr.ti/", meaningAr: "فريق إنقاذ" }
+      { word: "rescue party", ipa: "/ˈres.kjuː ˌpɑːr.ti/", meaningAr: "فريق إنقاذ" },
+      { word: "hydrogen", ipa: "/ˈhaɪ.drə.dʒən/", meaningAr: "غاز الهيدروجين" },
+      { word: "principle", ipa: "/ˈprɪn.sə.pəl/", meaningAr: "مبدأ" },
+      { word: "opening", ipa: "/ˈoʊ.pən.ɪŋ/", meaningAr: "فتحة" },
+      { word: "tunnel", ipa: "/ˈtʌn.əl/", meaningAr: "نفق" },
+      { word: "rope", ipa: "/roʊp/", meaningAr: "حبل" },
+      { word: "essential", ipa: "/ɪˈsen.ʃəl/", meaningAr: "ضروري / أساسي" },
+      { word: "relief", ipa: "/rɪˈliːf/", meaningAr: "ارتياح" }
     ],
     summative: [
       {
@@ -2362,13 +2426,13 @@ export const CHAPTERS = [
         qEn: "6. Evaluate the explorers’ decision to leave the Accala secretly. Was secrecy necessary, even after the Accala had helped them?",
         qAr: "6. قوّم قرار المستكشفين مغادرة «أكالا» سراً. هل كان التكتم ضرورياً حتى بعد أن ساعدهم «أكالا»؟",
         modelEn: "Yes, secrecy was practical because the Accala had repeatedly refused exit materials and wanted to keep the explorers as protectors, so an open departure might have faced opposition.",
-        modelAr: "نعم، كان التكتم عملياً لأن «أكالا» رفضوا مراراً مواد الخروج وأرادوا الإبقاء بالمستكشفين كحماة، ولذلك ربما واجهت المغادرة العلنية معارضة."
+        modelAr: "نعم، كان التكتم عملياً لأن «أكالا» رفضوا مراراً مواد الخروج وأرادوا الإبقاء على المستكشفين كحماة، ولذلك ربما واجهت المغادرة العلنية معارضة."
       },
       {
         qEn: "7. Evaluate Challenger’s insistence on carrying the heavy wooden case during the escape. Was this scientifically responsible or unnecessarily risky?",
         qAr: "7. قوّم إصرار تشالنجر على حمل الصندوق الخشبي الثقيل أثناء الهروب. هل كان ذلك مسؤولاً علمياً أم مجازفة غير ضرورية؟",
-        modelEn: "Carrying heavy bulky cargo during a secret cave crawl and rope descent added physical risk and slowed movement, though for Challenger it held pivotal proof for science.",
-        modelAr: "أضاف حمل حمولات ثقيلة وضخمة أثناء الزحف في كهف سري والنزول بحبل خطراً بدنياً وأبطأ الحركة، وإن كان يمثل بالنسبة لتشالنجر دليلاً محورياً للعلم."
+        modelEn: "Carrying heavy bulky cargo during a secret cave crawl and rope descent added physical risk and could slow the group down, though for Challenger it held pivotal proof for science.",
+        modelAr: "أضاف حمل حمولات ثقيلة وضخمة أثناء الزحف في كهف سري والنزول بحبل خطراً بدنياً وكان يمكن أن يبطئ الحركة، وإن كان يمثل بالنسبة لتشالنجر دليلاً محورياً للعلم."
       }
     ],
     jre: [
@@ -2582,7 +2646,14 @@ export const CHAPTERS = [
       { word: "diamond", ipa: "/ˈdaɪ.ə.mənd/", meaningAr: "ألماس" },
       { word: "share", ipa: "/ʃer/", meaningAr: "حصة / نصيب" },
       { word: "choice", ipa: "/tʃɔɪs/", meaningAr: "خيار / اختيار" },
-      { word: "capable", ipa: "/ˈkeɪ.pə.bəl/", meaningAr: "قادر / كفء" }
+      { word: "capable", ipa: "/ˈkeɪ.pə.bəl/", meaningAr: "قادر / كفء" },
+      { word: "rumor", ipa: "/ˈruː.mər/", meaningAr: "شائعة" },
+      { word: "sceptic", ipa: "/ˈskep.tɪk/", meaningAr: "متشكك" },
+      { word: "audience", ipa: "/ˈɑː.di.əns/", meaningAr: "جمهور / حضور" },
+      { word: "report", ipa: "/rɪˈpɔːrt/", meaningAr: "تقرير" },
+      { word: "disappointment", ipa: "/ˌdɪs.əˈpɔɪnt.mənt/", meaningAr: "خيبة أمل" },
+      { word: "approval", ipa: "/əˈpruː.vəl/", meaningAr: "موافقة / رضا" },
+      { word: "museum", ipa: "/mjuːˈziː.əm/", meaningAr: "متحف" }
     ],
     summative: [
       {
@@ -2600,8 +2671,8 @@ export const CHAPTERS = [
       {
         qEn: "3. How did Lord John discover the diamonds and what do the four explorers plan to do with their shares?",
         qAr: "3. كيف اكتشف لورد جون الألماس وماذا يخطط المستكشفون الأربعة لفعله بحصصهم؟",
-        modelEn: "Recognizing blue volcanic clay in the pterodactyl swamp like that of a diamond mine, Lord John secretly collected stones and confirmed a valuable diamond worth at least £200,000 split four ways: Challenger will build a private research museum, Summerlee will retire from teaching to finish delayed work, Lord John will fund another better-prepared expedition, and Malone joins the next trip.",
-        modelAr: "تعرّف لورد جون على الطين البركاني الأزرق في مستنقع البتيروداكتيل كطين مناجم الألماس، فجمع الأحجار سراً وتأكد من وجود ألماس ثمين بقيمة لا تقل عن مئتي ألف جنيه قُسّم إلى أربع حصص: سيبني تشالنجر متحفاً بحثياً خاصاً، وسيتقاعد سمرلي من التدريس لإنهاء أبحاث مؤجلة، وسينظم لورد جون رحلة أفضل استعداداً، وسينضم مالون للرحلة القادمة."
+        modelEn: "Lord John recognized blue volcanic clay like some he had seen in a diamond mine, so he secretly collected stones from the pterodactyl swamp. One stone, tested after the return, proved to be a valuable diamond, and he says the whole group is worth at least £200,000, to be divided into four equal shares: Challenger will build a private research museum, Summerlee will retire from teaching to finish delayed work, Lord John will fund another better-prepared expedition, and Malone joins the next trip.",
+        modelAr: "تعرّف لورد جون على طين بركاني أزرق يشبه ما رآه في منجم ألماس، فجمع الأحجار سراً من مستنقع البتيروداكتيل. وبعد العودة اختُبر حجر واحد فتبيّن أنه ألماسة ثمينة، ويقول إن المجموعة كلها تساوي مئتي ألف جنيه على الأقل، وتُقسم أربع حصص متساوية: سيبني تشالنجر متحفاً بحثياً خاصاً، وسيتقاعد سمرلي من التدريس لإنهاء أبحاث مؤجلة، وسينظم لورد جون رحلة أفضل استعداداً، وسينضم مالون للرحلة القادمة."
       },
       {
         qEn: "4. Analyze the significance of Lord John’s diamonds and Malone’s decision to join another expedition.",
@@ -2646,10 +2717,9 @@ export const CHAPTERS = [
         justifyAr: "نعم، توحي النهاية بأن النمو الشخصي واكتشاف الذات يفوقان الشهرة أو القبول العاطفي أو الثروة المادية.",
         reasoningEn: "Even after public fame, Gladys's marriage elsewhere, and a huge diamond fortune, Malone values what he learned about himself and his team most.",
         reasoningAr: "حتى بعد الشهرة العامة وزواج غلاديس من غيره وثروة الألماس الضخمة، يقدّر مالون أكثر ما تعلمه عن نفسه وعن فريقه.",
-        evidenceEn: "Malone moves past Gladys marrying William Potts, gains a share of £200,000 in diamonds, sees the hall stunned by the pterodactyl, and concludes that adventure is about discovering what you are capable of.",
-        evidenceAr: "يتجاوز مالون زواج غلاديس من ويليام بوتس، ويحصل على حصة من ألماس بقيمة 200 ألف جنيه، ويرى ذهول القاعة بالبتيروداكتيل، ويخلص إلى أن المغامرة هي اكتشاف ما أنت قادر عليه."
+        evidenceEn: "Malone moves past Gladys marrying William Potts, gains an equal share of diamonds worth at least £200,000, sees the hall stunned by the pterodactyl, and concludes that adventure is about discovering what you are capable of.",
+        evidenceAr: "يتجاوز مالون زواج غلاديس من ويليام بوتس، ويحصل على حصة متساوية من ألماس تبلغ قيمته 200 ألف جنيه على الأقل، ويرى ذهول القاعة بالبتيروداكتيل، ويخلص إلى أن المغامرة هي اكتشاف ما أنت قادر عليه."
       }
     ]
   }
 ];
-

@@ -1,3 +1,4 @@
+
 export const NOVEL_JRE_QUESTIONS = [
   {
     id: "2.1",
@@ -40,8 +41,8 @@ export const NOVEL_JRE_QUESTIONS = [
     justifyAr: "نعم، يكسب مالون معرفة الذات والشجاعة الحقيقية والرفقة الصادقة، وهي أسمى من الشهرة أو الأمل العاطفي أو المال.",
     reasoningEn: "Outer prizes like public sensation, Gladys's hand, or diamond wealth do not define his fulfillment; discovering what he can endure and do for others does.",
     reasoningAr: "لا تحدد المكاسب الخارجية كالضجة العامة أو يد غلاديس أو ثروة الألماس تحققه الحقيقي، بل يحدده اكتشاف ما يستطيع تحمله وفعله للآخرين.",
-    evidenceEn: "Starting from his desire for Gladys in Chapter 1, Malone faces her marriage to William Potts in Chapter 10, shares in £200,000 of diamonds, and chooses another expedition because he no longer needs her approval.",
-    evidenceAr: "انطلاقاً من رغبته في غلاديس في الفصل الأول، يواجه مالون زواجها من ويليام بوتس في الفصل العاشر، ويشارك في ألماس بقيمة 200 ألف جنيه، ويختار رحلة أخرى لأنه لم يعد بحاجة لموافقتها."
+    evidenceEn: "Starting from his desire for Gladys in Chapter 1, Malone faces her marriage to William Potts in Chapter 10, shares in diamonds worth at least £200,000, and chooses another expedition because he no longer needs her approval.",
+    evidenceAr: "انطلاقاً من رغبته في غلاديس في الفصل الأول، يواجه مالون زواجها من ويليام بوتس في الفصل العاشر، ويشارك في ألماس تبلغ قيمته 200 ألف جنيه على الأقل، ويختار رحلة أخرى لأنه لم يعد بحاجة لموافقتها."
   },
   {
     id: "2.5",
@@ -55,4 +56,3 @@ export const NOVEL_JRE_QUESTIONS = [
     evidenceAr: "يطالب سمرلي بدليل قابل للاختبار في الفصل الثالث، ويعترف بأن تشالنجر محق بعد رؤية كائنات ما قبل التاريخ في الفصل الخامس، ويقدم تقرير الشاهد الرئيسي في معهد علم الحيوان في الفصل العاشر."
   }
 ];
-

@@ -1,7 +1,9 @@
+
 import { NOVEL_SUMMATIVE_QUESTIONS } from "../data/novelSummative.js";
 import { NOVEL_JRE_QUESTIONS } from "../data/novelJre.js";
 import QuestionCard from "./QuestionCard.jsx";
 import ViewIntro from "./ViewIntro.jsx";
+import NovelReview from "./NovelReview.jsx";
 
 export default function SummativeView({ state, update }) {
   return (
@@ -10,6 +12,7 @@ export default function SummativeView({ state, update }) {
         title="التقييم الشامل للرواية — Novel Summative Assessment (20 سؤالاً)"
         text="أجب عن جميع الأسئلة العشرين (15 سؤالاً تحليلياً وتقويمياً + 5 أسئلة JRE: التبرير، الاستدلال، والأدلة) في جمل كاملة مدعومة بأحداث وأدلة من مختلف فصول الرواية، ويمكنك استعراض الإجابات النموذجية والشرح التفصيلي لكل سؤال."
       />
+      <NovelReview />
       <div className="summative-groups">
         <div className="stack">
           <h3 className="group-title">

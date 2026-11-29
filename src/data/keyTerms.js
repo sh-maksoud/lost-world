@@ -1,3 +1,4 @@
+
 export const KEY_TERMS = [
   {
     term: "plateau",
@@ -78,6 +79,69 @@ export const KEY_TERMS = [
     meaningAr: "عينة / نموذج: مثال لنبات أو حيوان أو صخرة أو جسم آخر يُجمع للدراسة والفحص.",
     exampleEn: "Professor Summerlee organized his plant and insect specimens on the voyage back to England.",
     exampleAr: "نظّم البروفيسور سمرلي عيناته من النباتات والحشرات خلال رحلة العودة إلى إنجلترا."
+  },
+  {
+    term: "evidence",
+    phonetic: "/ˈev.ɪ.dəns/ (EV-i-dens)",
+    meaningEn: "information or objects that help to prove whether something is true",
+    meaningAr: "دليل: معلومات أو أشياء تساعد على إثبات صحة أمر ما.",
+    exampleEn: "Maple White's sketchbook, the damaged photograph and the wing bone were Challenger's evidence.",
+    exampleAr: "كان دفتر مابل وايت والصورة التالفة وعظمة الجناح هي أدلة تشالنجر."
+  },
+  {
+    term: "skepticism",
+    phonetic: "/ˈskep.tɪ.sɪ.zəm/ (SKEP-ti-siz-um)",
+    meaningEn: "an attitude of doubting something until there is good proof",
+    meaningAr: "الشك العلمي: عدم التسليم بالأمر قبل وجود دليل مقنع.",
+    exampleEn: "Summerlee's skepticism made him demand proof that could be tested.",
+    exampleAr: "دفع شك سمرلي إلى المطالبة بدليل يمكن اختباره."
+  },
+  {
+    term: "zoologist",
+    phonetic: "/zoʊˈɑː.lə.dʒɪst/ (zoh-OL-uh-jist)",
+    meaningEn: "a scientist who studies animals",
+    meaningAr: "عالم الحيوان: عالم يدرس الحيوانات.",
+    exampleEn: "Professor Challenger was a famous but difficult zoologist.",
+    exampleAr: "كان البروفيسور تشالنجر عالم حيوان مشهوراً لكنه صعب الطباع."
+  },
+  {
+    term: "isolation",
+    phonetic: "/ˌaɪ.səˈleɪ.ʃən/ (eye-suh-LAY-shun)",
+    meaningEn: "the state of being separated from other places or people",
+    meaningAr: "العزلة: الانفصال عن الأماكن أو الناس الآخرين.",
+    exampleEn: "Challenger believed that isolation had helped ancient life to survive.",
+    exampleAr: "رأى تشالنجر أن العزلة ساعدت الحياة القديمة على البقاء."
+  },
+  {
+    term: "chasm",
+    phonetic: "/ˈkæz.əm/ (KAZ-um)",
+    meaningEn: "a very deep, wide crack or gap",
+    meaningAr: "هوة سحيقة: شق عميق وواسع.",
+    exampleEn: "A deep chasm separated the rock tower from the plateau.",
+    exampleAr: "فصلت هوة سحيقة بين البرج الصخري والهضبة."
+  },
+  {
+    term: "betrayal",
+    phonetic: "/bɪˈtreɪ.əl/ (bih-TRAY-ul)",
+    meaningEn: "an act of harming someone who trusted you",
+    meaningAr: "الخيانة: إيذاء من وثق بك.",
+    exampleEn: "Gomez's betrayal left the four explorers trapped.",
+    exampleAr: "تسببت خيانة غوميز في محاصرة المستكشفين الأربعة."
+  },
+  {
+    term: "loyalty",
+    phonetic: "/ˈlɔɪ.əl.ti/ (LOY-ul-tee)",
+    meaningEn: "faithful support for a person or group",
+    meaningAr: "الوفاء: الدعم المخلص لشخص أو جماعة.",
+    exampleEn: "Zambo showed his loyalty by staying below the plateau.",
+    exampleAr: "أظهر زامبو وفاءه بالبقاء أسفل الهضبة."
+  },
+  {
+    term: "balloon",
+    phonetic: "/bəˈluːn/ (buh-LOON)",
+    meaningEn: "a large bag filled with gas or hot air so that it rises",
+    meaningAr: "منطاد: كيس كبير يملأ بغاز أو هواء ساخن فيرتفع.",
+    exampleEn: "Challenger made a balloon from a dried membrane and filled it with gas.",
+    exampleAr: "صنع تشالنجر منطاداً من غشاء مجفف وملأه بالغاز."
   }
 ];
-
