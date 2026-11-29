@@ -1,6 +1,4 @@
-/* ==========================================================================
-   1. المتغيرات والألوان (Variables & Themes)
-   ========================================================================== */
+/* ============ المتغيرات والألوان ============ */
 :root {
   --ink: #17302e;
   --muted: #526966;
@@ -57,23 +55,7 @@
   color-scheme: dark;
 }
 
-/* ملحوظة: تم الإبقاء على هذا التعريف الافتراضي للوضع الداكن كما ورد في ملفك الأصلي */
-:root {
-  --ink: #e8edf4;
-  --muted: #a3afc0;
-  --bg: #10151d;
-  --surface: #19202b;
-  --soft: #222b38;
-  --line: #313c4d;
-  --primary: #3b6fd8;
-  --primary-dark: #2f5bb5;
-  --primary-soft: #1f3354;
-  color-scheme: dark;
-}
-
-/* ==========================================================================
-   2. الأساسيات (Base & Typography)
-   ========================================================================== */
+/* ============ الأساسيات ============ */
 *,
 *::before,
 *::after {
@@ -89,18 +71,29 @@ body {
   line-height: 1.6;
 }
 
-button,
-input,
-textarea,
-select {
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+input {
   font: inherit;
   color: inherit;
 }
 
-button {
-  background: transparent;
-  border: 0;
-  cursor: pointer;
+textarea {
+  font: inherit;
+  color: inherit;
+  resize: vertical;
+  display: block;
+}
+
+select {
+  font: inherit;
+  color: inherit;
 }
 
 button:disabled {
@@ -108,39 +101,24 @@ button:disabled {
   cursor: not-allowed;
 }
 
-textarea {
-  resize: vertical;
-  display: block;
-}
-
-.en-text,
-.en-ui {
+.en-text {
   direction: ltr;
   text-align: left;
   unicode-bidi: isolate;
-}
-
-.en-text {
   font-family: "Merriweather", "Inter", Georgia, serif;
 }
 
 .en-ui {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
   font-family: "Inter", sans-serif;
 }
 
-/* ==========================================================================
-   3. التخطيط العام (Layout & Containers)
-   ========================================================================== */
+/* ============ التخطيط العام ============ */
 .app {
+  min-height: 100vh;
   display: block;
-  min-height: 100vh;
-}
-
-.content {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
 }
 
 .container {
@@ -152,39 +130,44 @@ textarea {
 
 .main {
   flex: 1;
-  max-width: 62rem;
   padding-block: 24px;
+  max-width: 62rem;
 }
 
-.stack,
-.stack-lg,
-.summative-groups {
+.stack {
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
 .stack-lg {
+  display: flex;
+  flex-direction: column;
   gap: 24px;
 }
 
 .summative-groups {
+  display: flex;
+  flex-direction: column;
   gap: 20px;
 }
 
-.row,
-.row-between,
-.toolbar {
+.row {
   display: flex;
   align-items: center;
   gap: 8px;
 }
 
 .row-between {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   justify-content: space-between;
 }
 
 .toolbar {
+  display: flex;
+  align-items: center;
   flex-wrap: wrap;
   gap: 6px;
 }
@@ -192,13 +175,9 @@ textarea {
 .panel {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 14px;
   padding: 20px;
   box-shadow: var(--shadow-sm);
-}
-
-.panel-accent {
-  border: 1px solid var(--line);
+  border-radius: 14px;
 }
 
 .strong {
@@ -219,15 +198,20 @@ textarea {
   text-overflow: ellipsis;
 }
 
-/* ==========================================================================
-   4. الأزرار (Buttons)
-   ========================================================================== */
+.content {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* ============ الأزرار ============ */
 .btn {
   padding: 8px 14px;
-  border-radius: 10px;
-  font-size: 13px;
   font-weight: 700;
   transition: background-color 0.2s, color 0.2s;
+  border-radius: 10px;
+  font-size: 13px;
 }
 
 .btn-sm {
@@ -235,14 +219,12 @@ textarea {
 }
 
 .btn-amber,
-.btn-amber-static,
-.btn-submit {
+.btn-amber-static {
   background: var(--primary);
   color: #fff;
 }
 
-.btn-amber:hover:not(:disabled),
-.btn-submit:hover {
+.btn-amber:hover:not(:disabled) {
   background: var(--primary-dark);
 }
 
@@ -262,7 +244,6 @@ textarea {
 
 .btn-play {
   font-weight: 800;
-  box-shadow: none;
 }
 
 .btn-stop {
@@ -277,13 +258,12 @@ textarea {
 }
 
 .btn-model:hover {
-  background: var(--line);
   filter: brightness(0.96);
+  background: var(--line);
 }
 
 .btn-nav {
   padding: 10px 16px;
-  font-size: 14px;
 }
 
 .btn-dark {
@@ -297,9 +277,14 @@ textarea {
 }
 
 .btn-submit {
-  font-size: 14px;
   font-weight: 800;
   padding: 10px 16px;
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-submit:hover {
+  background: var(--primary-dark);
 }
 
 .link-btn {
@@ -312,25 +297,25 @@ textarea {
   color: var(--accent-text);
 }
 
-/* ==========================================================================
-   5. الحقول والمدخلات (Forms & Inputs)
-   ========================================================================== */
-.answer-input,
-.form-input {
+/* ============ الحقول ============ */
+.answer-input {
   width: 100%;
-  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 12px;
   font-size: 14px;
   color: var(--ink);
-}
-
-.answer-input {
   padding: 12px;
+  background: var(--surface);
 }
 
 .form-input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 14px;
+  color: var(--ink);
   padding: 10px 14px;
+  background: var(--surface);
 }
 
 .answer-input:focus,
@@ -342,13 +327,12 @@ textarea {
 
 button:focus-visible,
 select:focus-visible {
-  outline: 2px solid var(--primary);
+  outline: 2px solid var(--line);
   outline-offset: 2px;
+  outline-color: var(--primary);
 }
 
-/* ==========================================================================
-   6. القائمة الجانبية والتنقل (Sidebar & Navigation)
-   ========================================================================== */
+/* ============ القائمة الجانبية ============ */
 .sidebar {
   background: var(--surface);
   border-bottom: 1px solid var(--line);
@@ -525,26 +509,6 @@ select:focus-visible {
   color: var(--muted);
 }
 
-.menu-toggle {
-  display: none;
-}
-
-.scroll-top {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  z-index: 40;
-  padding: 12px 18px;
-  border-radius: 999px;
-  background: var(--primary);
-  color: #fff;
-  font-weight: 800;
-  box-shadow: var(--shadow);
-}
-
-/* ==========================================================================
-   7. اختيار الألوان (Theme Selector)
-   ========================================================================== */
 .theme-options {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -591,9 +555,7 @@ select:focus-visible {
   background: #10151d;
 }
 
-/* ==========================================================================
-   8. البحث (Search Results Panel)
-   ========================================================================== */
+/* ============ البحث ============ */
 .search-panel {
   margin-bottom: 24px;
   padding: 16px;
@@ -630,14 +592,16 @@ select:focus-visible {
   flex-shrink: 0;
 }
 
-.search-empty,
-.search-result {
+.search-empty {
   padding: 12px;
   background: var(--soft);
   border-radius: 12px;
 }
 
 .search-result {
+  padding: 12px;
+  background: var(--soft);
+  border-radius: 12px;
   display: flex;
   flex-direction: column;
   gap: 4px;
@@ -674,9 +638,7 @@ select:focus-visible {
   border-radius: 999px;
 }
 
-/* ==========================================================================
-   9. عنوان الفصل والتبويبات وأدوات القراءة (Hero, Tabs & Reader Controls)
-   ========================================================================== */
+/* ============ عنوان الفصل والتبويبات ============ */
 .hero {
   padding: 4px 0 0;
 }
@@ -716,15 +678,15 @@ select:focus-visible {
 }
 
 .section-tabs {
-  position: sticky;
-  top: 0;
-  z-index: 30;
   display: flex;
   flex-wrap: wrap;
   gap: 4px;
-  padding-top: 4px;
-  background: var(--bg);
   border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg);
+  padding-top: 4px;
 }
 
 .section-tab {
@@ -740,6 +702,56 @@ select:focus-visible {
 .section-tab.active {
   color: var(--accent-text);
   border-bottom-color: var(--primary);
+}
+
+/* ============ القراءة والصوت ============ */
+.para-card {
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.para-card.active-speech {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  box-shadow: 0 0 0 3px var(--line);
+}
+
+.para-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.para-number {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  background: var(--primary-soft);
+  color: var(--accent-text);
+}
+
+.para-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+  gap: 16px;
+}
+
+.para-text {
+  border-radius: 12px;
+  line-height: 2.2;
+  border: 0;
+  padding: 4px 0;
+  font-size: 16px;
+}
+
+.para-en {
+  color: var(--ink);
+  font-size: 15px;
 }
 
 .reader-controls {
@@ -790,9 +802,12 @@ select:focus-visible {
   font-size: 13px;
 }
 
-/* ==========================================================================
-   10. الشرح والمفردات والفقرات (Explanations, Vocabulary & Paragraphs)
-   ========================================================================== */
+.para-grid.two-columns .para-ar {
+  border-top: 1px dashed var(--line);
+  padding-top: 12px;
+}
+
+/* ============ الشرح والمفردات ============ */
 .section-title {
   font-family: var(--font-ar);
   font-size: 18px;
@@ -836,16 +851,22 @@ select:focus-visible {
   color: var(--muted);
 }
 
-.vocab-grid,
-.vocab-form,
-.words-grid {
+.vocab-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 10px;
 }
 
 .vocab-form {
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 12px;
+}
+
+.words-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
 }
 
 .vocab-card {
@@ -897,9 +918,9 @@ select:focus-visible {
   gap: 8px;
   min-width: 0;
   padding: 12px;
-  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 12px;
+  background: var(--surface);
 }
 
 .word-info {
@@ -932,70 +953,7 @@ select:focus-visible {
   background: #fee2e2;
 }
 
-.para-card {
-  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
-}
-
-.para-card.active-speech {
-  border-color: var(--primary);
-  background: var(--primary-soft);
-  box-shadow: 0 0 0 3px var(--line);
-}
-
-.para-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 12px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--line);
-}
-
-.para-number {
-  padding: 4px 10px;
-  background: var(--primary-soft);
-  color: var(--accent-text);
-  border-radius: 8px;
-  font-size: 12px;
-  font-weight: 800;
-}
-
-.para-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  align-items: start;
-  gap: 16px;
-}
-
-.para-text {
-  background: transparent;
-  border: 0;
-  padding: 4px 0;
-  border-radius: 12px;
-  font-size: 16px;
-  line-height: 2.2;
-}
-
-.para-en {
-  background: transparent;
-  color: var(--ink);
-  font-size: 15px;
-}
-
-.para-ar {
-  background: var(--soft);
-  border: 1px solid var(--line);
-}
-
-.para-grid.two-columns .para-ar {
-  border-top: 1px dashed var(--line);
-  padding-top: 12px;
-}
-
-/* ==========================================================================
-   11. الأسئلة وأدوات المذاكرة (Questions & Study Tools)
-   ========================================================================== */
+/* ============ الأسئلة ============ */
 .question-section {
   padding-top: 8px;
 }
@@ -1029,11 +987,11 @@ select:focus-visible {
 .jre-badge {
   align-self: flex-start;
   padding: 4px 10px;
-  background: var(--primary-soft);
-  color: var(--accent-text);
   border-radius: 999px;
   font-size: 12px;
   font-weight: 800;
+  background: var(--primary-soft);
+  color: var(--accent-text);
 }
 
 .question-texts {
@@ -1049,12 +1007,12 @@ select:focus-visible {
 
 .question-en {
   padding: 8px 12px;
-  background: var(--soft);
   border: 1px solid var(--line);
   border-radius: 12px;
   font-size: 14px;
   font-weight: 600;
   color: var(--muted);
+  background: var(--soft);
 }
 
 .model-answer {
@@ -1104,6 +1062,79 @@ select:focus-visible {
   padding-top: 16px;
 }
 
+/* ============ المصطلحات ============ */
+.terms-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.term-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.term-main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.term-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.term-name {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.term-phonetic {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-text);
+}
+
+.term-meaning {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 2;
+  color: var(--ink);
+}
+
+.term-definition {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 12px;
+  color: var(--muted);
+  background: var(--soft);
+}
+
+.term-example {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+}
+
+.term-example-ar {
+  font-weight: 600;
+}
+
+.term-example-en {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ============ أدوات المذاكرة ============ */
 .study-tools {
   display: flex;
   flex-direction: column;
@@ -1161,7 +1192,6 @@ select:focus-visible {
 
 .quiz-feedback {
   font-size: 14px;
-  font-weight: 700;
 }
 
 .progress-bar {
@@ -1177,83 +1207,7 @@ select:focus-visible {
   font-size: 13px;
 }
 
-/* ==========================================================================
-   12. المصطلحات (Glossary & Terms)
-   ========================================================================== */
-.terms-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 16px;
-}
-
-.term-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.term-main {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.term-head {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.term-name {
-  font-size: 20px;
-  font-weight: 800;
-}
-
-.term-phonetic {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--accent-text);
-}
-
-.term-meaning {
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 2;
-  color: var(--ink);
-}
-
-.term-definition {
-  padding: 12px;
-  background: var(--soft);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  font-size: 12px;
-  color: var(--muted);
-}
-
-.term-example {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding-top: 12px;
-  border-top: 1px solid var(--line);
-  font-size: 12px;
-}
-
-.term-example-ar {
-  font-weight: 600;
-}
-
-.term-example-en {
-  font-size: 12px;
-  color: var(--muted);
-}
-
-/* ==========================================================================
-   13. التنبيه والتذييل (Toast & Footer)
-   ========================================================================== */
+/* ============ عناصر عائمة والتذييل ============ */
 .toast {
   position: fixed;
   bottom: 20px;
@@ -1271,55 +1225,34 @@ select:focus-visible {
 }
 
 .footer {
-  margin-top: 32px;
   padding: 20px 16px;
-  background: transparent;
-  color: var(--muted);
-  border-top: 1px solid var(--line);
   text-align: center;
   font-size: 12px;
   font-family: var(--font-ar);
+  background: transparent;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  margin-top: 32px;
 }
 
-/* ==========================================================================
-   14. التجاوب مع الشاشات (Responsive Media Queries)
-   ========================================================================== */
-@media (max-width: 1023px) {
-  .menu-toggle {
-    display: block;
-    position: sticky;
-    top: 0;
-    z-index: 45;
-    width: 100%;
-    padding: 12px 16px;
-    text-align: right;
-    font-weight: 800;
-    background: var(--surface);
-    border-bottom: 1px solid var(--line);
-  }
-
-  .app:not(.menu-open) > .sidebar {
-    display: none;
-  }
-
-  .app.menu-open > .content {
-    display: none;
-  }
-
-  .section-tabs {
-    top: 48px;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    gap: 0;
-  }
-
-  .section-tab {
-    flex: 1 0 auto;
-    padding: 10px 6px;
-    font-size: 12px;
-  }
+.menu-toggle {
+  display: none;
 }
 
+.scroll-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 40;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 800;
+  box-shadow: var(--shadow);
+}
+
+/* ============ الشاشات المختلفة ============ */
 @media (min-width: 640px) {
   .container {
     padding-inline: 24px;
@@ -1364,12 +1297,12 @@ select:focus-visible {
     border-left: 1px solid var(--line);
   }
 
-  .tabs,
-  .chapter-list {
+  .tabs {
     flex-direction: column;
   }
 
   .chapter-list {
+    flex-direction: column;
     overflow: visible;
   }
 
@@ -1383,7 +1316,7 @@ select:focus-visible {
   }
 
   .scroll-top {
-    right: 314px; /* بجوار القائمة الجانبية */
+    right: 314px;
   }
 }
 
@@ -1398,3 +1331,64 @@ select:focus-visible {
     padding-top: 4px;
   }
 }
+
+@media (max-width: 1023px) {
+  .menu-toggle {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 45;
+    width: 100%;
+    padding: 12px 16px;
+    text-align: right;
+    font-weight: 800;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .app:not(.menu-open) > .sidebar,
+  .app.menu-open > .content {
+    display: none;
+  }
+
+  .section-tabs {
+    top: 48px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 0;
+  }
+
+  .section-tab {
+    flex: 1 0 auto;
+    padding: 10px 6px;
+    font-size: 12px;
+  }
+}
+
+
+/* ============ المؤلف والاختبار المتقدم ============ */
+.author summary { cursor: pointer; }
+.author-body { margin-top: 16px; margin-bottom: 4px; }
+.author { margin-bottom: 20px; }
+.exam .link-btn { align-self: flex-start; }
+.exam .quiz-option.en-ui { text-align: left; }
+.quiz-feedback { font-weight: 400; }
+
+
+
+
+/* ============ ترجمة الكلمة بالضغط ============ */
+.en-text { cursor: pointer; }
+.word-popup {
+  position: fixed; z-index: 60; width: 260px;
+  display: flex; flex-direction: column; gap: 8px; padding: 12px;
+  background: var(--surface); color: var(--ink);
+  border: 2px solid var(--primary); border-radius: 12px; box-shadow: var(--shadow);
+}
+.word-popup-meaning { max-height: 90px; overflow-y: auto; font-size: 15px; font-weight: 700; }
+
+
+
+/* ============ اختيار الصوت ============ */
+.voice-picker { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 16px; font-size: 13px; font-weight: 700; }
+.voice-picker select { flex: 1; min-width: 0; max-width: 360px; }

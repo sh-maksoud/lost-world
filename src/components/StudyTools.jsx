@@ -148,6 +148,7 @@
 import { useState } from "react";
 import { CHAPTERS } from "../data/chapters.js";
 import { CHAPTER_QUIZ } from "../data/chapterQuiz.js";
+import ExamQuiz from "./ExamQuiz.jsx";
 
 const shuffle = (list) => {
   const a = [...list];
@@ -274,7 +275,7 @@ export default function StudyTools({ state, update, resumePoint, onResume }) {
         </div>
       </div>
       {panel === "quiz" && state.activeMode === "chapters" && (
-        <Quiz key={chapter.number} chapter={chapter}
+        <ExamQuiz key={chapter.number} chapter={chapter}
           onFinish={(percent) => update((s) => ({
             contentQuizScores: { ...s.contentQuizScores, [chapter.number]: Math.max(percent, s.contentQuizScores?.[chapter.number] || 0) }
           }))} />

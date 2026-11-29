@@ -87,10 +87,14 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
               <div className="para-head">
                 <span className="para-number">{`فقرة ${idx + 1} من ${ch.paragraphs.length}`}</span>
                 <div className="row">
-                  <button onClick={() => speakText(p.en, idx)} title="استمع للفقرة بالإنجليزية"
+                  {/* <button onClick={() => speakText(p.en, idx)} title="استمع للفقرة بالإنجليزية"
                     className="btn btn-sm btn-amber">
                     🔊 استماع للفقرة
-                  </button>
+                  </button> */}
+                  <button onClick={() => (speakingIdx === idx ? stopSpeech() : speakText(p.en, idx))}
+  className={`btn btn-sm ${speakingIdx === idx ? "btn-stop" : "btn-amber"}`}>
+  {speakingIdx === idx ? "⏹ إيقاف" : "🔊 استماع للفقرة"}
+</button>
                 </div>
               </div>
               <div className={`para-grid ${mode === "side-by-side" ? "two-columns" : ""}`}>

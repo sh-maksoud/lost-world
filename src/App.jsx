@@ -9,6 +9,9 @@ import SummativeView from "./components/SummativeView.jsx";
 import TermsView from "./components/TermsView.jsx";
 import StudyTools from "./components/StudyTools.jsx";
 import ScrollHelpers from "./components/ScrollHelpers.jsx";
+import AboutAuthor from "./components/AboutAuthor.jsx";
+import WordTranslator from "./components/WordTranslator.jsx";
+import VoicePicker from "./components/VoicePicker.jsx";
 
 export default function App() {
   const [state, update] = useAppState();
@@ -69,8 +72,11 @@ export default function App() {
   }, [state.activeMode, state.activeChapter, section]);
 
   useEffect(() => {
-    document.documentElement.dataset.theme = "dark";
-  }, []);
+    // document.documentElement.dataset.theme = "dark";
+  //   document.documentElement.dataset.theme = state.theme;
+  // }, []);
+  document.documentElement.dataset.theme = state.theme;
+}, [state.theme]);
 
   useEffect(() => {
     if (!scrollTarget) return;
@@ -93,9 +99,12 @@ export default function App() {
         answered={Object.values(state.answers).filter((v) => v && v.trim().length > 0).length}
         onSelectChapter={(num) => { switchMode("chapters"); selectChapter(num); }} />
       <ScrollHelpers /> 
+      <WordTranslator speakText={speech.speakText} update={update} />
       <div className="content">
         <main className="container main" style={{ zoom: state.fontScale || 1 }}>
           <StudyTools state={state} update={update} resumePoint={resumePoint} onResume={resume} />
+          <VoicePicker speakText={speech.speakText} />
+          {state.activeMode === "chapters" && <AboutAuthor />}
           <SearchResults query={query} onSelect={openResult} onClose={() => setQuery("")} />
           {state.activeMode === "chapters" && (
             <ChaptersView section={section} onSection={setSection} state={state} update={update}
