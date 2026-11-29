@@ -235,3 +235,13 @@
   .audio-bar .toolbar .btn, .audio-bar .rate .rate-select { box-sizing: border-box; height: 38px; min-height: 38px; }
   .audio-bar { align-items: center; }
 }
+
+/* قائمة اختيار الفصل في أعلى صفحة الفصل */
+.chapter-picker { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 2px solid var(--primary); border-radius: 14px; }
+.chapter-picker label { flex: 0 0 auto; font-weight: 800; white-space: nowrap; }
+.chapter-picker select { flex: 1 1 auto; min-width: 0; height: 42px; padding-inline: 4px; font: inherit; font-weight: 700; font-size: 16px; color: inherit; background: transparent; border: 0; border-radius: 10px; cursor: pointer; }
+.chapter-picker select option { color: #17312d; background: #fff; }
+@media (max-width: 360px) {
+  .chapter-picker { gap: 4px; padding-inline: 8px; }
+  .chapter-picker label, .chapter-picker select { font-size: 14px; }
+}

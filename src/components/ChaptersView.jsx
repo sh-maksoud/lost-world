@@ -35,6 +35,16 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
   return (
     <section className="stack-lg">
       <div className="stack-lg">
+        <div className="chapter-picker">
+          <label htmlFor="chapterSelect">📚 اختر الفصل:</label>
+          <select id="chapterSelect" value={ch.number}
+            onChange={(e) => onSelectChapter(Number(e.target.value))}>
+            {CHAPTERS.map((c) => (
+              <option key={c.number} value={c.number}>{`${c.number}. ${c.shortTitleAr.split(": ").slice(1).join(": ")}`}</option>
+            ))}
+          </select>
+        </div>
+
         <div className="hero stack">
           <SceneArt scene={ch.number} className="chapter-art" />
           <div className="hero-top">

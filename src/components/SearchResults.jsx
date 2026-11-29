@@ -18,6 +18,14 @@ const normalize = (text) =>
     .replace(/ئ/g, "ي")
     .replace(/’/g, "'");
 
+// مقطع قصير من النص الإنجليزي حول الكلمة المطلوبة
+function excerpt(text, q) {
+  const at = Math.max(0, normalize(text).indexOf(q));
+  const start = at > 60 ? text.indexOf(" ", at - 60) + 1 : 0;
+  const part = text.slice(start, start + 170);
+  return `${start > 0 ? "..." : ""}${part}${start + 170 < text.length ? "..." : ""}`;
+}
+
 // مفاتيح الأسئلة هنا مطابقة للمفاتيح المستخدمة في صفحات الأسئلة
 function chapterQuestions(ch) {
   const extra = EXTRA_QUESTIONS[ch.number] || { open: [], jre: [] };
@@ -30,6 +38,8 @@ function chapterQuestions(ch) {
 }
 
 function search(q) {
+  // تظهر النتائج بلغة البحث: إنجليزية إذا لم يحتوِ البحث على حروف عربية
+  const en = !/[\u0600-\u06FF]/.test(q);
   const chapters = [];
   const terms = [];
   const questions = [];
@@ -39,18 +49,18 @@ function search(q) {
   CHAPTERS.forEach((ch) => {
     if (has(ch.titleEn, ch.shortTitleAr, ch.explanationAr)) {
       chapters.push({
-        type: "فصل",
-        title: `${ch.shortTitleAr} — ${ch.titleEn}`,
-        snippet: ch.explanationAr.slice(0, 150) + "...",
+        type: en ? "Chapter" : "فصل",
+        title: en ? ch.titleEn : ch.shortTitleAr,
+        snippet: en ? excerpt(ch.paragraphs[0].en, q) : ch.explanationAr.slice(0, 150) + "...",
         target: { mode: "chapters", chapter: ch.number }
       });
     }
     chapterQuestions(ch).forEach(([item, key]) => {
       if (has(item.qEn, item.qAr)) {
         questions.push({
-          type: `سؤال — الفصل ${ch.number}`,
-          title: item.qAr,
-          snippet: item.qEn,
+          type: en ? `Question — Chapter ${ch.number}` : `سؤال — الفصل ${ch.number}`,
+          title: en ? item.qEn : item.qAr,
+          snippet: "",
           target: { mode: "chapters", chapter: ch.number, question: key }
         });
       }
@@ -58,9 +68,9 @@ function search(q) {
     ch.paragraphs.forEach((p, idx) => {
       if (has(p.en, p.ar)) {
         paragraphs.push({
-          type: `نص الفصل ${ch.number}`,
-          title: `${ch.shortTitleAr} (فقرة ${idx + 1})`,
-          snippet: p.ar,
+          type: en ? `Story — Chapter ${ch.number}` : `نص الفصل ${ch.number}`,
+          title: en ? `${ch.titleEn} (paragraph ${idx + 1})` : `${ch.shortTitleAr} (فقرة ${idx + 1})`,
+          snippet: en ? excerpt(p.en, q) : p.ar,
           target: { mode: "chapters", chapter: ch.number, paragraph: idx }
         });
       }
@@ -71,9 +81,9 @@ function search(q) {
     list.forEach((item) => {
       if (has(item.qEn, item.qAr, item.modelAr)) {
         questions.push({
-          type: "تقييم شامل",
-          title: item.qAr,
-          snippet: item.qEn,
+          type: en ? "Final assessment" : "تقييم شامل",
+          title: en ? item.qEn : item.qAr,
+          snippet: "",
           target: { mode: "summative", question: prefix + item.id }
         });
       }
@@ -83,9 +93,9 @@ function search(q) {
   KEY_TERMS.forEach((t) => {
     if (has(t.term, t.meaningEn, t.meaningAr)) {
       terms.push({
-        type: "مصطلح",
-        title: `${t.term} — ${t.meaningAr.split(":")[0]}`,
-        snippet: t.meaningAr,
+        type: en ? "Key term" : "مصطلح",
+        title: en ? t.term : `${t.term} — ${t.meaningAr.split(":")[0]}`,
+        snippet: en ? t.meaningEn : t.meaningAr,
         target: { mode: "terms" }
       });
     }
@@ -116,10 +126,10 @@ export default function SearchResults({ query, onSelect, onClose }) {
           results.map((r, i) => (
             <button key={i} onClick={() => onSelect(r.target)} className="search-result">
               <div className="row-between">
-                <span className="strong">{r.title}</span>
+                <span className="strong" dir="auto">{r.title}</span>
                 <span className="badge-dark badge-small">{r.type}</span>
               </div>
-              <p className="search-snippet" dir="auto">{r.snippet}</p>
+              {r.snippet && <p className="search-snippet" dir="auto">{r.snippet}</p>}
             </button>
           ))
         )}
