@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { isSpeechSupported } from "../hooks/useSpeech.js";
-import { VOICE_KEY, readVoiceName } from "../utils/voice.js";
+import { VOICE_KEY, readVoiceName, studyVoices } from "../utils/voice.js";
 
 export default function VoicePicker({ speakText }) {
   const [voices, setVoices] = useState([]);
@@ -10,7 +10,7 @@ export default function VoicePicker({ speakText }) {
     if (!isSpeechSupported()) return;
     const synth = window.speechSynthesis;
     // قائمة الأصوات قد تصل متأخرة، لذلك ننتظر حدث voiceschanged
-    const load = () => setVoices(synth.getVoices().filter((v) => v.lang.toLowerCase().startsWith("en")));
+    const load = () => setVoices(studyVoices(synth.getVoices()));
     load();
     synth.addEventListener?.("voiceschanged", load);
     return () => synth.removeEventListener?.("voiceschanged", load);

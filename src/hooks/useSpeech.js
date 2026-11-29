@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { readVoiceName } from "../utils/voice.js";
+import { readVoiceName, studyVoices } from "../utils/voice.js";
 
 export const isSpeechSupported = () =>
   typeof window !== "undefined" &&
@@ -8,7 +8,7 @@ export const isSpeechSupported = () =>
 
 function pickEnglishVoice() {
   if (!isSpeechSupported()) return null;
-  const voices = window.speechSynthesis.getVoices() || [];
+  const voices = studyVoices(window.speechSynthesis.getVoices() || []);
   const find = (prefix) => voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(prefix));
   // return find("en-gb") || find("en-us") || find("en") || null;
     const chosen = voices.find((v) => v.name === readVoiceName());
