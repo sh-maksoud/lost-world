@@ -1,7 +1,0 @@
-{
-  "name": "lost-world-voice-maker",
-  "private": true,
-  "type": "module",
-  "scripts": { "voices": "node make-voices.mjs" },
-  "dependencies": { "kokoro-js": "^1.2.0" }
-}
