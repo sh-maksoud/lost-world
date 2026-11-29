@@ -1392,3 +1392,33 @@ select:focus-visible {
 /* ============ اختيار الصوت ============ */
 .voice-picker { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 16px; font-size: 13px; font-weight: 700; }
 .voice-picker select { flex: 1; min-width: 0; max-width: 360px; }
+
+
+/* ============ شريط الأدوات السفلي ============ */
+body { padding-bottom: 72px; }
+.study-tools { display: none; }
+.tools-bar {
+  position: fixed; inset-inline: 0; bottom: 0; z-index: 48;
+  display: flex; justify-content: center; gap: 4px;
+  height: 64px; padding: 6px;
+  background: var(--surface); border-top: 1px solid var(--line); box-shadow: var(--shadow);
+}
+.tool-btn {
+  flex: 1; max-width: 130px; min-width: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  border-radius: 10px; font-size: 12px; font-weight: 700; line-height: 1.3; text-align: center;
+}
+.tool-btn:hover:not(:disabled) { background: var(--soft); }
+.tool-btn.active { background: var(--primary); color: #fff; }
+.tools-sheet {
+  position: fixed; bottom: 72px; left: 50%; transform: translateX(-50%); z-index: 47;
+  width: min(760px, calc(100% - 16px)); max-height: calc(100vh - 150px); overflow-y: auto;
+  display: flex; flex-direction: column; gap: 8px; padding: 8px;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow);
+}
+.tools-sheet > * { flex-shrink: 0; }
+.sheet-close { align-self: flex-start; }
+.scroll-top, .toast { bottom: 80px; }
+@media (max-width: 480px) {
+  .tool-btn { font-size: 10px; }
+}
