@@ -1,0 +1,577 @@
+{
+ "chapter": 7,
+ "intro": 4,
+ "outro": 4.5,
+ "segments": [
+  {
+   "p": 1,
+   "who": "n",
+   "en": "Lord John and I moved slowly through the forest."
+  },
+  {
+   "p": 1,
+   "who": "n",
+   "en": "We avoided open ground and stopped whenever we heard the strange clicking calls of the ape-men."
+  },
+  {
+   "p": 1,
+   "who": "n",
+   "en": "More than once we hid in bushes while a group passed close by."
+  },
+  {
+   "p": 2,
+   "who": "n",
+   "en": "Near the cliff we could see Zambo far below, still waiting at his camp."
+  },
+  {
+   "p": 2,
+   "who": "n",
+   "en": "I wanted to call to him, but Lord John shook his head."
+  },
+  {
+   "p": 2,
+   "who": "n",
+   "en": "A shout could reveal our position."
+  },
+  {
+   "p": 3,
+   "who": "n",
+   "en": "After two hours he raised one hand and pointed ahead."
+  },
+  {
+   "p": 4,
+   "who": "n",
+   "en": "Through the leaves I saw a large clearing."
+  },
+  {
+   "p": 4,
+   "who": "n",
+   "en": "Huts made from branches had been built high in the surrounding trees."
+  },
+  {
+   "p": 4,
+   "who": "n",
+   "en": "Ape-men crowded the branches and the ground below."
+  },
+  {
+   "p": 4,
+   "who": "n",
+   "en": "In the center stood several prisoners."
+  },
+  {
+   "p": 5,
+   "who": "n",
+   "en": "I recognized Professor Summerlee at once."
+  },
+  {
+   "p": 5,
+   "who": "n",
+   "en": "His clothes were torn and his head was bowed."
+  },
+  {
+   "p": 6,
+   "who": "n",
+   "en": "Challenger stood nearby, guarded but not tied as tightly."
+  },
+  {
+   "p": 6,
+   "who": "n",
+   "en": "Beside them were several small, strong-looking human prisoners - members of the group whose smoke I had seen near the lake."
+  },
+  {
+   "p": 7,
+   "who": "n",
+   "en": "Lord John pulled me back into cover."
+  },
+  {
+   "p": 8,
+   "who": "roxton",
+   "en": "\"We wait until we have a clear shot,\""
+  },
+  {
+   "p": 8,
+   "who": "n",
+   "en": "he whispered. What happened next was difficult to watch."
+  },
+  {
+   "p": 9,
+   "who": "n",
+   "en": "The ape-men led one of the human prisoners to the edge of the cliff."
+  },
+  {
+   "p": 9,
+   "who": "n",
+   "en": "Far below, sharp bamboo canes grew from the ground."
+  },
+  {
+   "p": 9,
+   "who": "n",
+   "en": "The prisoners were being forced over the edge as part of a cruel ceremony."
+  },
+  {
+   "p": 10,
+   "who": "n",
+   "en": "One man was thrown."
+  },
+  {
+   "p": 11,
+   "who": "n",
+   "en": "The ape-men shouted and jumped with excitement."
+  },
+  {
+   "p": 11,
+   "who": "n",
+   "en": "Summerlee was brought forward next."
+  },
+  {
+   "p": 12,
+   "who": "n",
+   "en": "Challenger struggled against his guards. He shouted and tried to stop them, but the ape chief pushed him aside."
+  },
+  {
+   "p": 13,
+   "who": "n",
+   "en": "Lord John raised his rifle."
+  },
+  {
+   "p": 13,
+   "who": "roxton",
+   "en": "\"Now,\""
+  },
+  {
+   "p": 13,
+   "who": "n",
+   "en": "he said."
+  },
+  {
+   "p": 14,
+   "who": "n",
+   "en": "His first shot hit the chief."
+  },
+  {
+   "p": 14,
+   "who": "n",
+   "en": "The creature fell."
+  },
+  {
+   "p": 15,
+   "who": "n",
+   "en": "I fired at the guards holding Summerlee."
+  },
+  {
+   "p": 15,
+   "who": "n",
+   "en": "Lord John fired again. Confusion spread through the clearing."
+  },
+  {
+   "p": 15,
+   "who": "n",
+   "en": "The ape-men had never faced rifles at close range."
+  },
+  {
+   "p": 15,
+   "who": "n",
+   "en": "They did not understand where the sudden attack was coming from."
+  },
+  {
+   "p": 16,
+   "who": "roxton",
+   "en": "\"Move!\""
+  },
+  {
+   "p": 16,
+   "who": "n",
+   "en": "Lord John shouted."
+  },
+  {
+   "p": 17,
+   "who": "n",
+   "en": "Challenger seized Summerlee and pulled him towards the trees."
+  },
+  {
+   "p": 17,
+   "who": "n",
+   "en": "I ran out to meet them and pushed a loaded rifle into Challenger’s hands."
+  },
+  {
+   "p": 17,
+   "who": "n",
+   "en": "Lord John covered our retreat."
+  },
+  {
+   "p": 18,
+   "who": "n",
+   "en": "The remaining human prisoners followed us."
+  },
+  {
+   "p": 18,
+   "who": "n",
+   "en": "Ape-men rushed from the bushes behind, but each time they came too close, Lord John’s accurate shooting forced them back."
+  },
+  {
+   "p": 19,
+   "who": "n",
+   "en": "Summerlee was exhausted and could barely walk."
+  },
+  {
+   "p": 19,
+   "who": "n",
+   "en": "Challenger and I supported him between us."
+  },
+  {
+   "p": 20,
+   "who": "n",
+   "en": "After a long, desperate retreat, we reached our hidden shelter in the thick bushes."
+  },
+  {
+   "p": 21,
+   "who": "n",
+   "en": "For several minutes no one spoke."
+  },
+  {
+   "p": 22,
+   "who": "n",
+   "en": "Then Summerlee looked at me."
+  },
+  {
+   "p": 22,
+   "who": "summerlee",
+   "en": "\"Mr Malone,\""
+  },
+  {
+   "p": 22,
+   "who": "n",
+   "en": "he said weakly,"
+  },
+  {
+   "p": 22,
+   "who": "summerlee",
+   "en": "\"I believe I owe you and Lord John a considerable debt.\""
+  },
+  {
+   "p": 23,
+   "who": "roxton",
+   "en": "\"You can repay it by staying alive,\""
+  },
+  {
+   "p": 23,
+   "who": "n",
+   "en": "Lord John replied."
+  },
+  {
+   "p": 24,
+   "who": "n",
+   "en": "The rescued prisoners called themselves Accala."
+  },
+  {
+   "p": 24,
+   "who": "n",
+   "en": "We could not understand their language, but one young man was clearly their leader."
+  },
+  {
+   "p": 24,
+   "who": "n",
+   "en": "He had a shaved area at the front of his head and carried himself with quiet authority."
+  },
+  {
+   "p": 24,
+   "who": "n",
+   "en": "The others treated him with great respect."
+  },
+  {
+   "p": 25,
+   "who": "n",
+   "en": "Using gestures, he explained that the Accala lived in caves on the far side of Lake Gladys."
+  },
+  {
+   "p": 25,
+   "who": "n",
+   "en": "The ape-men controlled the forest on this side of the plateau."
+  },
+  {
+   "p": 25,
+   "who": "n",
+   "en": "The two groups had fought for generations."
+  },
+  {
+   "p": 25,
+   "who": "n",
+   "en": "The ape-men often captured Accala hunters and carried them away."
+  },
+  {
+   "p": 26,
+   "who": "n",
+   "en": "The young chief repeatedly pointed towards the lake, then at us, then toward the forest of the ape-men."
+  },
+  {
+   "p": 26,
+   "who": "n",
+   "en": "He wanted to return to his people."
+  },
+  {
+   "p": 27,
+   "who": "challenger",
+   "en": "\"We should go with them,\""
+  },
+  {
+   "p": 27,
+   "who": "n",
+   "en": "Challenger said."
+  },
+  {
+   "p": 27,
+   "who": "challenger",
+   "en": "\"Their caves may reveal how humans first reached the plateau.\""
+  },
+  {
+   "p": 28,
+   "who": "n",
+   "en": "Summerlee looked at him in disbelief."
+  },
+  {
+   "p": 28,
+   "who": "summerlee",
+   "en": "\"Our first task is to escape this place.\""
+  },
+  {
+   "p": 29,
+   "who": "challenger",
+   "en": "\"And how do you propose to do that without learning more about its inhabitants?\""
+  },
+  {
+   "p": 30,
+   "who": "n",
+   "en": "For once, Lord John ended the argument quickly."
+  },
+  {
+   "p": 30,
+   "who": "roxton",
+   "en": "\"The ape-men know our old camp."
+  },
+  {
+   "p": 30,
+   "who": "roxton",
+   "en": "We cannot stay here. The Accala have friends, food, and a defensible position."
+  },
+  {
+   "p": 30,
+   "who": "roxton",
+   "en": "We go with them.\""
+  },
+  {
+   "p": 31,
+   "who": "n",
+   "en": "The next afternoon we started across the plateau."
+  },
+  {
+   "p": 32,
+   "who": "n",
+   "en": "We were a strange group: four exhausted travelers carrying modern rifles, several rescued Accala, and a young chief guiding us through a land of dinosaurs."
+  },
+  {
+   "p": 33,
+   "who": "n",
+   "en": "At the shore of Lake Gladys, the Accala suddenly began shouting with joy."
+  },
+  {
+   "p": 33,
+   "who": "n",
+   "en": "A fleet of canoes was moving across the water towards us."
+  },
+  {
+   "p": 34,
+   "who": "n",
+   "en": "The young chief’s people had come looking for him."
+  },
+  {
+   "p": 35,
+   "who": "n",
+   "en": "When the canoes reached shore, dozens of Accala rushed forward."
+  },
+  {
+   "p": 35,
+   "who": "n",
+   "en": "They embraced the rescued men and surrounded their young leader."
+  },
+  {
+   "p": 35,
+   "who": "n",
+   "en": "Many then turned toward us and bowed or touched our hands."
+  },
+  {
+   "p": 35,
+   "who": "n",
+   "en": "It was clear that they understood we had helped save him."
+  },
+  {
+   "p": 36,
+   "who": "n",
+   "en": "We crossed the lake in their canoes."
+  },
+  {
+   "p": 36,
+   "who": "n",
+   "en": "For the first time I saw the far cliffs closely."
+  },
+  {
+   "p": 36,
+   "who": "n",
+   "en": "Many dark cave entrances opened high above the ground, reached by narrow stone steps."
+  },
+  {
+   "p": 37,
+   "who": "n",
+   "en": "The Accala village was protected from large animals by its height."
+  },
+  {
+   "p": 37,
+   "who": "n",
+   "en": "Inside the caves were sleeping areas, stores, tools, and drawings of the plateau’s creatures."
+  },
+  {
+   "p": 37,
+   "who": "n",
+   "en": "The walls showed iguanodons, flying reptiles, huge fish-like animals, and many shapes we had not yet seen."
+  },
+  {
+   "p": 38,
+   "who": "n",
+   "en": "Challenger and Summerlee forgot their exhaustion."
+  },
+  {
+   "p": 38,
+   "who": "n",
+   "en": "They examined everything."
+  },
+  {
+   "p": 38,
+   "who": "summerlee",
+   "en": "\"A natural record of the animal life,\""
+  },
+  {
+   "p": 38,
+   "who": "n",
+   "en": "Summerlee said."
+  },
+  {
+   "p": 39,
+   "who": "challenger",
+   "en": "\"And perhaps of its history,\""
+  },
+  {
+   "p": 39,
+   "who": "n",
+   "en": "Challenger added."
+  },
+  {
+   "p": 40,
+   "who": "n",
+   "en": "That evening the Accala held a council."
+  },
+  {
+   "p": 40,
+   "who": "n",
+   "en": "The young chief spoke passionately, pointing again and again toward the forest of the ape-men."
+  },
+  {
+   "p": 40,
+   "who": "n",
+   "en": "We could not follow his words, but we understood the meaning."
+  },
+  {
+   "p": 41,
+   "who": "n",
+   "en": "He wanted to fight."
+  },
+  {
+   "p": 42,
+   "who": "n",
+   "en": "Lord John watched him carefully."
+  },
+  {
+   "p": 42,
+   "who": "roxton",
+   "en": "\"He thinks this is his chance."
+  },
+  {
+   "p": 42,
+   "who": "roxton",
+   "en": "Their enemies have captured and killed his people for years."
+  },
+  {
+   "p": 42,
+   "who": "roxton",
+   "en": "Now he has us and our rifles.\""
+  },
+  {
+   "p": 43,
+   "who": "n",
+   "en": "Summerlee frowned."
+  },
+  {
+   "p": 43,
+   "who": "summerlee",
+   "en": "\"We did not come here to join a war.\""
+  },
+  {
+   "p": 44,
+   "who": "roxton",
+   "en": "\"No,\""
+  },
+  {
+   "p": 44,
+   "who": "n",
+   "en": "Lord John said,"
+  },
+  {
+   "p": 44,
+   "who": "roxton",
+   "en": "\"but the ape-men will come after us anyway."
+  },
+  {
+   "p": 44,
+   "who": "roxton",
+   "en": "And these people saved us by giving us shelter.\""
+  },
+  {
+   "p": 45,
+   "who": "n",
+   "en": "Challenger nodded."
+  },
+  {
+   "p": 45,
+   "who": "challenger",
+   "en": "\"If their victory also gives us safe access to the plateau, it may be necessary.\""
+  },
+  {
+   "p": 46,
+   "who": "n",
+   "en": "I thought of the prisoners at the cliff."
+  },
+  {
+   "p": 46,
+   "who": "n",
+   "en": "I did not want more violence, but I knew the ape-men were already hunting us."
+  },
+  {
+   "p": 47,
+   "who": "n",
+   "en": "The next morning, hundreds of Accala gathered with spears and bows."
+  },
+  {
+   "p": 47,
+   "who": "n",
+   "en": "The four of us checked our rifles."
+  },
+  {
+   "p": 48,
+   "who": "n",
+   "en": "The expedition had come to search for scientific truth."
+  },
+  {
+   "p": 49,
+   "who": "n",
+   "en": "Now we were about to take part in a battle for the lost world."
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "chapter": 1,
+ "intro": 4,
+ "outro": 4.5,
+ "segments": [
+  {
+   "p": 1,
+   "who": "n",
+   "en": "My name is Edward Malone, and at the time this story began I was a young reporter on the Daily Gazette in London."
+  },
+  {
+   "p": 1,
+   "who": "n",
+   "en": "I was twenty-three, full of energy, and certain that a great life was waiting for me."
+  },
+  {
+   "p": 1,
+   "who": "n",
+   "en": "The problem was that I had no idea how to begin it."
+  },
+  {
+   "p": 2,
+   "who": "n",
+   "en": "There was also Gladys Hungerton. I admired her more than anyone I had ever met, and one evening I finally asked her to marry me."
+  },
+  {
+   "p": 2,
+   "who": "n",
+   "en": "She did not laugh at me or become angry."
+  },
+  {
+   "p": 2,
+   "who": "n",
+   "en": "Instead, she looked serious and told me that she valued our friendship but did not love me in the way I hoped."
+  },
+  {
+   "p": 3,
+   "who": "n",
+   "en": "Gladys said"
+  },
+  {
+   "p": 3,
+   "who": "gladys",
+   "en": "\"I love a man who has done something brave."
+  },
+  {
+   "p": 3,
+   "who": "gladys",
+   "en": "Someone who has faced danger, traveled into the unknown, and proved that he can act when it matters.\""
+  },
+  {
+   "p": 4,
+   "who": "n",
+   "en": "I tried to joke."
+  },
+  {
+   "p": 4,
+   "who": "malone",
+   "en": "\"So I must discover a new country before you will consider me?\""
+  },
+  {
+   "p": 5,
+   "who": "gladys",
+   "en": "\"Not for me,\""
+  },
+  {
+   "p": 5,
+   "who": "n",
+   "en": "she replied."
+  },
+  {
+   "p": 5,
+   "who": "gladys",
+   "en": "\"If a man is truly brave, he does not act just to impress someone else."
+  },
+  {
+   "p": 5,
+   "who": "gladys",
+   "en": "He acts because courage is part of his character.\""
+  },
+  {
+   "p": 6,
+   "who": "n",
+   "en": "Her words stayed with me. I left her house feeling disappointed, but also strangely excited."
+  },
+  {
+   "p": 7,
+   "who": "n",
+   "en": "London suddenly seemed too safe. I wanted a challenge - something that would test me and give my life a clearer purpose."
+  },
+  {
+   "p": 8,
+   "who": "n",
+   "en": "The next evening I went straight to my editor, Mr McArdle."
+  },
+  {
+   "p": 8,
+   "who": "n",
+   "en": "He was an experienced newspaper man who had seen every kind of young reporter."
+  },
+  {
+   "p": 8,
+   "who": "n",
+   "en": "When I asked him to send me on a dangerous assignment, he pushed his glasses up and stared at me."
+  },
+  {
+   "p": 9,
+   "who": "mcardle",
+   "en": "\"You want danger?\""
+  },
+  {
+   "p": 9,
+   "who": "n",
+   "en": "he said."
+  },
+  {
+   "p": 9,
+   "who": "mcardle",
+   "en": "\"Most sensible people want to avoid it.\""
+  },
+  {
+   "p": 9,
+   "who": "malone",
+   "en": "\"I want a real story, sir."
+  },
+  {
+   "p": 9,
+   "who": "malone",
+   "en": "Something difficult.\""
+  },
+  {
+   "p": 10,
+   "who": "n",
+   "en": "He studied me for a moment, then smiled."
+  },
+  {
+   "p": 10,
+   "who": "mcardle",
+   "en": "\"Perhaps I do have a job for you."
+  },
+  {
+   "p": 10,
+   "who": "mcardle",
+   "en": "Have you heard of Professor George Edward Challenger?\""
+  },
+  {
+   "p": 11,
+   "who": "n",
+   "en": "Of course I had. Almost everyone in the newspaper world knew his name."
+  },
+  {
+   "p": 11,
+   "who": "n",
+   "en": "Challenger was a famous zoologist, brilliant but extremely difficult."
+  },
+  {
+   "p": 11,
+   "who": "n",
+   "en": "He had recently returned from South America with an extraordinary story about unknown animals."
+  },
+  {
+   "p": 11,
+   "who": "n",
+   "en": "When scientists questioned him, he refused to give clear details."
+  },
+  {
+   "p": 11,
+   "who": "n",
+   "en": "When reporters tried to interview him, he often threw them out of his house - sometimes literally."
+  },
+  {
+   "p": 12,
+   "who": "malone",
+   "en": "\"Do you want me to interview him?\""
+  },
+  {
+   "p": 12,
+   "who": "n",
+   "en": "I asked."
+  },
+  {
+   "p": 13,
+   "who": "mcardle",
+   "en": "\"If you can get through the front door,\""
+  },
+  {
+   "p": 13,
+   "who": "n",
+   "en": "McArdle replied."
+  },
+  {
+   "p": 13,
+   "who": "mcardle",
+   "en": "\"Two years ago Challenger traveled alone through a little-known part of South America."
+  },
+  {
+   "p": 13,
+   "who": "mcardle",
+   "en": "He came back claiming that something remarkable had happened."
+  },
+  {
+   "p": 13,
+   "who": "mcardle",
+   "en": "He had damaged photographs, strange sketches, and a few pieces of evidence, but he would not reveal the exact place."
+  },
+  {
+   "p": 13,
+   "who": "mcardle",
+   "en": "Most people think he is either mistaken or lying."
+  },
+  {
+   "p": 13,
+   "who": "mcardle",
+   "en": "Find out which.\""
+  },
+  {
+   "p": 14,
+   "who": "n",
+   "en": "This was exactly the kind of chance I had been looking for."
+  },
+  {
+   "p": 14,
+   "who": "n",
+   "en": "Yet there was one problem: Challenger hated journalists."
+  },
+  {
+   "p": 14,
+   "who": "n",
+   "en": "If I arrived honestly and said I worked for the Gazette, the interview would probably end before it began."
+  },
+  {
+   "p": 15,
+   "who": "n",
+   "en": "That night I went to the Savage Club, where many writers and scientists met."
+  },
+  {
+   "p": 15,
+   "who": "n",
+   "en": "I found my friend Tarp Henry, who worked for a scientific journal, and asked what he knew about Challenger."
+  },
+  {
+   "p": 16,
+   "who": "henry",
+   "en": "\"He is clever,\""
+  },
+  {
+   "p": 16,
+   "who": "n",
+   "en": "Henry said,"
+  },
+  {
+   "p": 16,
+   "who": "henry",
+   "en": "\"but impossible. He argues with everyone."
+  },
+  {
+   "p": 16,
+   "who": "henry",
+   "en": "At a scientific meeting in Vienna he almost started a battle over a theory of evolution."
+  },
+  {
+   "p": 16,
+   "who": "henry",
+   "en": "If you want to speak to him, do not mention newspapers.\""
+  },
+  {
+   "p": 17,
+   "who": "n",
+   "en": "That gave me an idea. I asked Henry to find Challenger's latest scientific paper."
+  },
+  {
+   "p": 17,
+   "who": "n",
+   "en": "It was full of technical language I barely understood, but I copied one complicated sentence and used it in a letter."
+  },
+  {
+   "p": 17,
+   "who": "n",
+   "en": "I pretended to be a young student who admired Challenger's work but had a question about one of his arguments."
+  },
+  {
+   "p": 18,
+   "who": "n",
+   "en": "Henry read the letter and laughed."
+  },
+  {
+   "p": 18,
+   "who": "henry",
+   "en": "\"You are taking a risk, Malone."
+  },
+  {
+   "p": 18,
+   "who": "henry",
+   "en": "He may realize at once that you know nothing about the subject.\""
+  },
+  {
+   "p": 19,
+   "who": "malone",
+   "en": "\"I only need to get inside his study,\""
+  },
+  {
+   "p": 19,
+   "who": "n",
+   "en": "I said."
+  },
+  {
+   "p": 19,
+   "who": "malone",
+   "en": "\"After that, I will take my chance.\""
+  },
+  {
+   "p": 20,
+   "who": "n",
+   "en": "Two days later a reply arrived."
+  },
+  {
+   "p": 20,
+   "who": "n",
+   "en": "The handwriting looked as aggressive as the man himself."
+  },
+  {
+   "p": 20,
+   "who": "n",
+   "en": "Challenger wrote that my question showed poor understanding, but he was willing to explain the matter in person."
+  },
+  {
+   "p": 20,
+   "who": "n",
+   "en": "He gave me an appointment for eleven o'clock on Wednesday morning."
+  },
+  {
+   "p": 21,
+   "who": "n",
+   "en": "I should have been nervous. Instead, I felt as if my real life had finally begun."
+  },
+  {
+   "p": 22,
+   "who": "n",
+   "en": "On Wednesday I traveled to Professor Challenger's large house in Kensington."
+  },
+  {
+   "p": 22,
+   "who": "n",
+   "en": "A quiet servant named Austin opened the door."
+  },
+  {
+   "p": 22,
+   "who": "n",
+   "en": "Before he could take me to the study, a small, lively woman stopped me in the hall."
+  },
+  {
+   "p": 23,
+   "who": "mrs",
+   "en": "\"You have come to see my husband?\""
+  },
+  {
+   "p": 23,
+   "who": "n",
+   "en": "she asked."
+  },
+  {
+   "p": 23,
+   "who": "malone",
+   "en": "\"Yes, Mrs Challenger.\""
+  },
+  {
+   "p": 24,
+   "who": "n",
+   "en": "She lowered her voice."
+  },
+  {
+   "p": 24,
+   "who": "mrs",
+   "en": "\"Then I should warn you. George is a perfectly impossible person."
+  },
+  {
+   "p": 24,
+   "who": "mrs",
+   "en": "If he becomes angry, do not argue too long.\""
+  },
+  {
+   "p": 25,
+   "who": "n",
+   "en": "A deep voice suddenly roared from behind a closed door."
+  },
+  {
+   "p": 25,
+   "who": "n",
+   "en": "Austin opened it, and I entered."
+  },
+  {
+   "p": 25,
+   "who": "n",
+   "en": "Professor Challenger sat behind a wide desk covered with books, maps, fossils, and papers."
+  },
+  {
+   "p": 26,
+   "who": "n",
+   "en": "He was shorter than I expected, but enormously broad."
+  },
+  {
+   "p": 26,
+   "who": "n",
+   "en": "His black beard spread across his chest, and his sharp grey-blue eyes seemed to measure every weakness in me."
+  },
+  {
+   "p": 27,
+   "who": "challenger",
+   "en": "\"Well?\""
+  },
+  {
+   "p": 27,
+   "who": "n",
+   "en": "he demanded."
+  },
+  {
+   "p": 27,
+   "who": "challenger",
+   "en": "\"You are the young man who has difficulty understanding plain science?\""
+  },
+  {
+   "p": 28,
+   "who": "n",
+   "en": "I had entered looking for adventure."
+  },
+  {
+   "p": 28,
+   "who": "n",
+   "en": "I had found it sooner than I expected."
+  }
+ ]
+}
