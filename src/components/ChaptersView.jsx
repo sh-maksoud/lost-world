@@ -10,9 +10,9 @@ import ChapterVideo from "./ChapterVideo.jsx";
 import { EXTRA_QUESTIONS } from "../data/extraQuestions.js";
 
 const DISPLAY_MODES = [
-  ["side-by-side", "إنجليزي + عربي معاً"],
-  ["en-only", "الإنجليزي فقط"],
-  ["ar-only", "الترجمة العربية فقط"]
+  ["side-by-side", "إنجليزي + عربي"],
+  ["en-only", "إنجليزي فقط"],
+  ["ar-only", "عربي فقط"]
 ];
 
 export default function ChaptersView({ state, update, speech, showToast, onSelectChapter, section, onSection, onAbout, filter, onFilter: setFilter }) {
@@ -65,9 +65,9 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
         {section === "text" && (
           <div className="stack-lg">
 <div className="reader-controls">
-            <div className="toolbar">
+            <div className="toolbar mode-toggle" role="group" aria-label="طريقة عرض النص">
               {DISPLAY_MODES.map(([value, label]) => (
-                <button key={value} onClick={() => update({ showTranslationMode: value })}
+                <button key={value} onClick={() => update({ showTranslationMode: value })} aria-pressed={mode === value}
                   className={`btn btn-sm ${mode === value ? "btn-amber-static" : "btn-forest"}`}>
                   {label}
                 </button>
@@ -77,7 +77,7 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
             <div className="toolbar">
               <button onClick={() => togglePlayChapter(ch.paragraphs)}
                 className={`btn btn-play ${isSpeakingAll ? "btn-stop" : "btn-amber"}`}>
-                {isSpeakingAll ? "⏹ إيقاف قراءة الفصل" : "▶ استماع للفصل كاملاً (إنجليزي)"}
+                {isSpeakingAll ? "⏹ إيقاف القراءة" : "▶ استماع للفصل"}
               </button>
               <button onClick={stopSpeech} className="btn btn-forest">
                 ⏹ إيقاف
@@ -92,9 +92,9 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
                   showToast(`تم ضبط سرعة النطق إلى ${rate}x`);
                 }}
                 className="rate-select">
-                <option value="0.75">بطيء (0.75x)</option>
-                <option value="1">طبيعي (1.0x)</option>
-                <option value="1.15">سريع قليلاً (1.15x)</option>
+                <option value="0.75">بطيء 0.75x</option>
+                <option value="1">عادي 1x</option>
+                <option value="1.15">سريع 1.15x</option>
               </select>
             </div>
           </div>
