@@ -23,7 +23,7 @@ const MODEL_AR = "سُميت الرواية «العالم المفقود» لأ
 export default function AboutTitle() {
   return (
     <details className="panel author">
-      <summary className="section-title">Why "The Lost World"? — سبب تسمية الرواية</summary>
+      <summary className="section-title"><bdi dir="ltr">Why "The Lost World"?</bdi> — سبب تسمية الرواية</summary>
       <div className="stack author-body">
         {REASONS.map(([title, en, ar, ref]) => (
           <div key={title}>

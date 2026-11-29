@@ -1,41 +1,9 @@
-// import { CHAPTERS } from "../data/chapters.js";
-// import { KEY_TERMS } from "../data/keyTerms.js";
-
-// const normalize = (w) => w.trim().toLowerCase().replace(/\s+/g, " ");
-
-// // قاموس من مفردات الرواية نفسها (يعمل دون إنترنت)
-// const GLOSSARY = new Map();
-// CHAPTERS.forEach((ch) => ch.vocabNotes.forEach((v) => GLOSSARY.set(normalize(v.word), v.meaningAr)));
-// KEY_TERMS.forEach((t) => GLOSSARY.set(normalize(t.term), t.meaningAr.split(":")[0]));
-
-// // يبحث في قاموس الرواية أولاً، ثم في خدمة MyMemory المجانية
-// export async function translateToArabic(word) {
-//   const key = normalize(word);
-//   if (GLOSSARY.has(key)) return GLOSSARY.get(key);
-
-//   const params = new URLSearchParams({ q: word, langpair: "en|ar" });
-//   const res = await fetch(`https://api.mymemory.translated.net/get?${params}`, {
-//     signal: AbortSignal.timeout(8000)
-//   });
-//   if (!res.ok) throw new Error(`HTTP ${res.status}`);
-//   const data = await res.json();
-//   const text = data?.responseData?.translatedText?.trim();
-//   // عند تجاوز الحد اليومي تعيد الخدمة رسالة إنجليزية بدل الترجمة
-//   if (Number(data.responseStatus) !== 200 || !/[؀-ۿ]/.test(text || "")) {
-//     throw new Error("No Arabic translation");
-//   }
-//   return text;
-// }
-
-
-
-
-
 import { CHAPTERS } from "../data/chapters.js";
 import { KEY_TERMS } from "../data/keyTerms.js";
+import { STORY_WORDS, STORY_CONTEXT } from "../data/storyGlossary.js";
 
 const normalize = (w) => w.trim().toLowerCase().replace(/\s+/g, " ");
-const isArabic = (t) => /[\u0600-\u06FF]/.test(t || "");
+const isArabic = (t) => /[؀-ۿ]/.test(t || "");
 
 const GLOSSARY = new Map();
 CHAPTERS.forEach((ch) => ch.vocabNotes.forEach((v) => GLOSSARY.set(normalize(v.word), v.meaningAr)));
@@ -61,9 +29,22 @@ const SERVICES = [
   }
 ];
 
-export async function translateToArabic(word) {
+// معنى الكلمة كما وردت في فقرة محددة من القصة، و ref بصيغة "رقم الفصل.رقم الفقرة"
+function storyMeaning(key, ref) {
+  const word = key.replace(/’/g, "'");
+  if (ref && Object.hasOwn(STORY_CONTEXT, word) && STORY_CONTEXT[word][ref]) return STORY_CONTEXT[word][ref];
+  return Object.hasOwn(STORY_WORDS, word) ? STORY_WORDS[word] : null;
+}
+
+export async function translateToArabic(word, ref) {
   const key = normalize(word);
-  if (GLOSSARY.has(key)) return GLOSSARY.get(key);
+  // الضغط على كلمة داخل القصة: معناها في سياقها أولاً
+  // الإضافة اليدوية للمفكرة: ملاحظات المفردات أولاً ثم قاموس القصة
+  const local = ref
+    ? storyMeaning(key, ref) || GLOSSARY.get(key)
+    : GLOSSARY.get(key) || storyMeaning(key);
+  if (local) return local;
+  // الترجمة الآلية للكلمات التي ليست في القصة فقط
   for (const service of SERVICES) {
     try {
       const text = (await service(key)).trim();

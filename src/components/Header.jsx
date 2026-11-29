@@ -3,9 +3,11 @@ import { CHAPTERS } from "../data/chapters.js";
 const THEMES = [["teal", "فيروزي"], ["plum", "بنفسجي"], ["rose", "وردي"], ["dark", "داكن"]];
 
 const TABS = [
+  ["home", "🏠 الرئيسية"],
   ["chapters", "الفصول والأسئلة (1–10)"],
   ["summative", "التقييم الشامل (20 سؤالاً)"],
-  ["terms", "المصطلحات الأساسية"]
+  ["terms", "المصطلحات الأساسية"],
+  ["about", "عن الرواية والمؤلف"]
 ];
 
 export default function Header({ activeMode, onSwitchMode, query, onQuery, activeChapter, onSelectChapter, answered, theme, onTheme }) {
@@ -18,7 +20,8 @@ export default function Header({ activeMode, onSwitchMode, query, onQuery, activ
             </div>
             <div>
               <h1 className="brand-title">
-                العالم المفقود — The Lost World{" "}
+                العالم المفقود
+                <span className="brand-en" dir="ltr">The Lost World</span>
                 <span className="grade">Grade 11</span>
               </h1>
               <p className="brand-subtitle">
@@ -48,7 +51,8 @@ export default function Header({ activeMode, onSwitchMode, query, onQuery, activ
               type="text"
               value={query}
               onChange={(e) => onQuery(e.target.value)}
-              placeholder="ابحث في الفصول، الشخصيات، الأسئلة، أو المصطلحات الإنجليزية والعربية..."
+              placeholder="ابحث في القصة والأسئلة..."
+              aria-label="ابحث في نص القصة والأسئلة والمصطلحات بالعربية أو الإنجليزية"
               className="search-input"
             />
             {query.trim() && (
@@ -60,7 +64,7 @@ export default function Header({ activeMode, onSwitchMode, query, onQuery, activ
 
         <div>
           <div className="pills-head">
-            <span className="pills-title">اختر الفصل الدراسي (10 فصول كاملة):</span>
+            <span className="pills-title">اختر الفصل (10 فصول كاملة):</span>
             <span className="badge">{`إجاباتك المحفوظة: ${answered}`}</span>
           </div>
           <div className="chapter-list">

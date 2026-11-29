@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { translateToArabic } from "../utils/translate.js";
 
@@ -28,7 +27,7 @@ export default function VocabNotebook({ words, update, speakText, showToast }) {
         meaningAr = "كلمة للمراجعة والنطق";
       }
     }
-    update((s) => ({ customWords: [{ word: w, meaningAr }, ...s.customWords].slice(0, 20) }));
+    update((s) => ({ customWords: [{ word: w, meaningAr }, ...s.customWords] }));
     showToast(failed ? `تعذرت ترجمة "${w}".` : `تمت إضافة "${w}".`);
   };
 

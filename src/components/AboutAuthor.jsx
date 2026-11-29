@@ -14,7 +14,7 @@ const FACTS = [
 export default function AboutAuthor() {
   return (
     <details className="panel author">
-      <summary className="section-title">About the Author — عن المؤلف</summary>
+      <summary className="section-title"><bdi dir="ltr">About the Author</bdi> — عن المؤلف</summary>
       <div className="stack author-body">
         {FACTS.map(([en, ar]) => (
           <div key={en}>

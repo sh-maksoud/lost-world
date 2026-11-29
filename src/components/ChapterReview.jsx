@@ -16,14 +16,14 @@ export default function ChapterReview({ chapter, speakText }) {
   return (
     <>
       <details className="panel author" key={`points-${chapter}`}>
-        <summary className="section-title">Main Points — أهم النقاط</summary>
+        <summary className="section-title"><bdi dir="ltr">Main Points</bdi> — أهم النقاط</summary>
         <div className="stack author-body">
           {data.points.map(([en, ar]) => <Pair key={en} en={en} ar={ar} />)}
         </div>
       </details>
 
       <details className="panel author" key={`themes-${chapter}`}>
-        <summary className="section-title">Chapter Themes — موضوعات الفصل</summary>
+        <summary className="section-title"><bdi dir="ltr">Chapter Themes</bdi> — موضوعات الفصل</summary>
         <div className="stack author-body">
           {data.themes.map(([nameEn, nameAr, en, ar]) => (
             <div key={nameEn}>
@@ -36,7 +36,7 @@ export default function ChapterReview({ chapter, speakText }) {
       </details>
 
       <details className="panel author" key={`quotes-${chapter}`}>
-        <summary className="section-title">Who Said What? — من قال ماذا؟</summary>
+        <summary className="section-title"><bdi dir="ltr">Who Said What?</bdi> — من قال ماذا؟</summary>
         <div className="stack author-body">
           {data.quotes.map(([speaker, quote, para]) => (
             <div key={quote}>

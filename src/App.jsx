@@ -9,11 +9,11 @@ import SummativeView from "./components/SummativeView.jsx";
 import TermsView from "./components/TermsView.jsx";
 import StudyTools from "./components/StudyTools.jsx";
 import ScrollHelpers from "./components/ScrollHelpers.jsx";
-import AboutAuthor from "./components/AboutAuthor.jsx";
-import AboutTitle from "./components/AboutTitle.jsx";
 import WordTranslator from "./components/WordTranslator.jsx";
 import VoicePicker from "./components/VoicePicker.jsx";
-import AboutNovel from "./components/AboutNovel.jsx";
+import AboutView from "./components/AboutView.jsx";
+import HomeView from "./components/HomeView.jsx";
+import "./extra.css";
 
 export default function App() {
   const [state, update] = useAppState();
@@ -22,6 +22,7 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [scrollTarget, setScrollTarget] = useState(null);
   const [section, setSection] = useState("text");
+  const [questionFilter, setQuestionFilter] = useState("all");
   const [menuOpen, setMenuOpen] = useState(false);
   // مكان التوقف في الزيارة السابقة (يُقرأ مرة واحدة عند فتح الموقع)
   const [resumePoint, setResumePoint] = useState(state.lastRead || null);
@@ -39,12 +40,29 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const openResult = ({ mode, chapter, paragraph }) => {
+  const openResult = ({ mode, chapter, paragraph, question }) => {
     switchMode(mode);
+    // على الشاشات الصغيرة تُغلق نتائج البحث بعد الاختيار حتى يظهر المطلوب
+    if (window.innerWidth < 1024) setQuery("");
     if (chapter) selectChapter(chapter);
-    // نتيجة من نص فصل تفتح تبويب النص، ونتيجة الفصل تفتح الشرح
-    if (chapter) setSection(paragraph !== undefined ? "text" : "explain");
-    if (paragraph !== undefined) setScrollTarget({ paragraph });
+    // نتيجة من نص الفصل تفتح تبويب النص، ونتيجة السؤال تفتح الأسئلة، ونتيجة الفصل تفتح الشرح
+    if (chapter) setSection(question ? "questions" : paragraph !== undefined ? "text" : "explain");
+    if (question) {
+      setQuestionFilter("all");
+      setScrollTarget({ id: `q-${question}` });
+    }
+    if (paragraph !== undefined) setScrollTarget({ id: `para-card-${paragraph}` });
+  };
+
+  const startChapter = (num) => {
+    switchMode("chapters");
+    setSection("text");
+    selectChapter(num);
+  };
+
+  const openMode = (mode) => {
+    switchMode(mode);
+    window.scrollTo({ top: 0 });
   };
 
   const resume = () => {
@@ -74,23 +92,23 @@ export default function App() {
   }, [state.activeMode, state.activeChapter, section]);
 
   useEffect(() => {
-    // document.documentElement.dataset.theme = "dark";
-  //   document.documentElement.dataset.theme = state.theme;
-  // }, []);
-  document.documentElement.dataset.theme = state.theme;
-}, [state.theme]);
+    document.documentElement.dataset.theme = state.theme;
+  }, [state.theme]);
 
   useEffect(() => {
     if (!scrollTarget) return;
     const timer = setTimeout(() => {
-      document.getElementById(`para-card-${scrollTarget.paragraph}`)
-        ?.scrollIntoView({ behavior: "smooth", block: "center" });
-    }, 120);
+      const el = document.getElementById(scrollTarget.id);
+      if (!el) return;
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      el.classList.add("flash");
+      setTimeout(() => el.classList.remove("flash"), 2600);
+    }, 350);
     return () => clearTimeout(timer);
   }, [scrollTarget]);
 
   return (
-    <div className={`app ${menuOpen ? "menu-open" : ""}`}>
+    <div className={`app ${menuOpen ? "menu-open" : ""} ${query.trim() ? "searching" : ""}`}>
       <button className="menu-toggle" aria-expanded={menuOpen}
         onClick={() => { setMenuOpen(!menuOpen); window.scrollTo({ top: 0 }); }}>
         {menuOpen ? "✕ إغلاق القائمة" : "☰ القائمة"}
@@ -105,17 +123,24 @@ export default function App() {
       <div className="content">
         <main className="container main" style={{ zoom: state.fontScale || 1 }}>
           <StudyTools state={state} update={update} resumePoint={resumePoint} onResume={resume} />
-          <VoicePicker speakText={speech.speakText} />
-          {state.activeMode === "chapters" && <AboutNovel />}
-          {state.activeMode === "chapters" && <AboutTitle />}
-          {state.activeMode === "chapters" && <AboutAuthor />}
           <SearchResults query={query} onSelect={openResult} onClose={() => setQuery("")} />
+          {state.activeMode === "home" && (
+            <HomeView resumePoint={resumePoint} onResume={resume} onChapter={startChapter} onMode={openMode} />
+          )}
           {state.activeMode === "chapters" && (
             <ChaptersView section={section} onSection={setSection} state={state} update={update}
-              speech={speech} showToast={showToast} onSelectChapter={selectChapter} />
+              filter={questionFilter} onFilter={setQuestionFilter}
+              speech={speech} showToast={showToast} onSelectChapter={selectChapter}
+              onAbout={() => { switchMode("about"); window.scrollTo({ top: 0 }); }} />
           )}
           {state.activeMode === "summative" && <SummativeView state={state} update={update} />}
-          {state.activeMode === "terms" && <TermsView speakText={speech.speakText} />}
+          {state.activeMode === "terms" && (
+            <>
+              <VoicePicker speakText={speech.speakText} />
+              <TermsView speakText={speech.speakText} />
+            </>
+          )}
+          {state.activeMode === "about" && <AboutView />}
         </main>
 
         {toast && <div role="status" className="toast">{toast}</div>}

@@ -4,15 +4,30 @@ const JRE_PARTS = [
   ["3. الأدلة", "evidence"]
 ];
 
+const SELF_CHECK = [
+  "أجبت عن السؤال بحكم واضح (Justify)",
+  "شرحت لماذا (Reasoning)",
+  "ذكرت دليلين محددين من القصة (Evidence)",
+  "تأكدت أن كل دليل يدعم حكمي"
+];
+
 export default function QuestionCard({
   item, storageKey, state, update, placeholder, rows = 4,
   badge, jre = false, evidenceSource = "النص"
 }) {
   const value = state.answers[storageKey] || "";
   const isOpen = !!state.openModels[storageKey];
+  const checks = state.jreChecks?.[storageKey] || [];
+  const checked = SELF_CHECK.filter((_, i) => checks[i]).length;
+
+  const toggleCheck = (i) => update((s) => {
+    const next = SELF_CHECK.map((_, n) => !!s.jreChecks?.[storageKey]?.[n]);
+    next[i] = !next[i];
+    return { jreChecks: { ...s.jreChecks, [storageKey]: next } };
+  });
 
   return (
-    <div className={`panel question-card ${jre ? "question-card-jre" : ""}`}>
+    <div id={`q-${storageKey}`} className={`panel question-card ${jre ? "question-card-jre" : ""}`}>
       {badge && (
         <div className="jre-badge">{badge}</div>
       )}
@@ -29,7 +44,19 @@ export default function QuestionCard({
         }}
         placeholder={placeholder}
         className="answer-input"
+        aria-label={`إجابتك عن السؤال: ${item.qAr}`}
       />
+      {jre && (
+        <fieldset className="self-check">
+          <legend>{`راجع إجابتك قبل عرض النموذج: ${checked} / ${SELF_CHECK.length}`}</legend>
+          {SELF_CHECK.map((label, i) => (
+            <label key={label}>
+              <input type="checkbox" checked={!!checks[i]} onChange={() => toggleCheck(i)} />
+              <span>{label}</span>
+            </label>
+          ))}
+        </fieldset>
+      )}
       <button
         onClick={() => update((s) => ({ openModels: { ...s.openModels, [storageKey]: !s.openModels[storageKey] } }))}
         className="btn btn-model"

@@ -1,10 +1,13 @@
-
 import { CHAPTERS } from "../data/chapters.js";
 import { isSpeechSupported } from "../hooks/useSpeech.js";
 import QuestionCard from "./QuestionCard.jsx";
 import VocabNotebook from "./VocabNotebook.jsx";
 import ExtraQuestions from "./ExtraQuestions.jsx";
 import ChapterReview from "./ChapterReview.jsx";
+import VoicePicker from "./VoicePicker.jsx";
+import SceneArt from "./SceneArt.jsx";
+import ChapterVideo from "./ChapterVideo.jsx";
+import { EXTRA_QUESTIONS } from "../data/extraQuestions.js";
 
 const DISPLAY_MODES = [
   ["side-by-side", "إنجليزي + عربي معاً"],
@@ -12,22 +15,36 @@ const DISPLAY_MODES = [
   ["ar-only", "الترجمة العربية فقط"]
 ];
 
-export default function ChaptersView({ state, update, speech, showToast, onSelectChapter, section, onSection }) {
+export default function ChaptersView({ state, update, speech, showToast, onSelectChapter, section, onSection, onAbout, filter, onFilter: setFilter }) {
   const ch = CHAPTERS.find((c) => c.number === state.activeChapter) || CHAPTERS[0];
   const { speakingIdx, isSpeakingAll, speakText, stopSpeech, togglePlayChapter } = speech;
   const mode = state.showTranslationMode;
   const showEn = mode !== "ar-only";
   const showAr = mode !== "en-only";
 
+  const extra = EXTRA_QUESTIONS[ch.number] || { open: [], jre: [] };
+  const jreCount = ch.jre.length + extra.jre.length;
+  const filters = [
+    ["all", "الكل", ch.summative.length + jreCount + extra.open.length],
+    ["chapter", "أسئلة الفصل", ch.summative.length],
+    ["jre", "JRE", jreCount],
+    ["extra", "أسئلة إضافية", extra.open.length]
+  ];
+  const show = (type) => filter === "all" || filter === type;
+
   return (
     <section className="stack-lg">
       <div className="stack-lg">
         <div className="hero stack">
+          <SceneArt scene={ch.number} className="chapter-art" />
           <div className="hero-top">
             <div>
               <span className="eyebrow">النص الكامل والترجمة والشرح والنطق</span>
               <h2 className="hero-title">{ch.shortTitleAr}</h2>
               <p className="en-ui hero-subtitle">{ch.titleEn}</p>
+              <button type="button" className="link-btn about-link" onClick={onAbout}>
+                📖 عن الرواية والمؤلف
+              </button>
             </div>
           </div>
 
@@ -39,8 +56,8 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
         </div>
 
         <div className="section-tabs" role="tablist">
-          {[["text", "النص والترجمة"], ["explain", "الشرح والمفردات"], ["notebook", "مفكرة النطق"], ["questions", "الأسئلة"]].map(([value, label]) => (
-            <button key={value} role="tab" aria-selected={section === value} onClick={() => onSection(value)}
+          {[["text", "النص والترجمة"], ["video", "🎬 فيديو الفصل"], ["explain", "الشرح والمفردات"], ["notebook", "مفكرة النطق"], ["questions", "الأسئلة"]].map(([value, label]) => (
+            <button key={value} role="tab" aria-selected={section === value} onClick={() => { if (value === "video") stopSpeech(); onSection(value); }}
               className={`section-tab ${section === value ? "active" : ""}`}>{label}</button>
           ))}
         </div>
@@ -81,6 +98,7 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
               </select>
             </div>
           </div>
+          <VoicePicker speakText={speakText} />
 
 </div>
         <div className="stack">
@@ -97,13 +115,17 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
                 </div>
               </div>
               <div className={`para-grid ${mode === "side-by-side" ? "two-columns" : ""}`}>
-                {showEn && <div className="en-text para-text para-en">{p.en}</div>}
+                {showEn && <div className="en-text para-text para-en" data-ref={`${ch.number}.${idx + 1}`}>{p.en}</div>}
                 {showAr && <div className="para-text para-ar">{p.ar}</div>}
               </div>
             </article>
           ))}
         </div>
           </div>
+        )}
+
+        {section === "video" && (
+          <ChapterVideo chapter={ch.number} title={ch.shortTitleAr} onPlay={stopSpeech} />
         )}
 
         {section === "explain" && (
@@ -151,6 +173,16 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
 
         {section === "questions" && (
           <div className="stack-lg">
+        <div className="question-filters" role="group" aria-label="نوع الأسئلة">
+          {filters.map(([value, label, count]) => (
+            <button key={value} type="button" aria-pressed={filter === value} onClick={() => setFilter(value)}
+              className={`btn btn-sm ${filter === value ? "btn-amber-static" : "btn-forest"}`}>
+              {`${label} (${count})`}
+            </button>
+          ))}
+        </div>
+
+        {show("chapter") && (
         <div className="stack question-section">
           <h3 className="group-title">
             {`أسئلة نهاية الفصل — Chapter Summative Questions (${ch.summative.length} أسئلة)`}
@@ -163,7 +195,9 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
             })}
           </div>
         </div>
+        )}
 
+        {show("jre") && (
         <div className="stack question-section">
           <h3 className="group-title group-title-green">
             {`أسئلة التبرير والاستدلال والأدلة — Chapter JRE Questions (${ch.jre.length} سؤالان)`}
@@ -177,10 +211,14 @@ export default function ChaptersView({ state, update, speech, showToast, onSelec
             })}
           </div>
         </div>
+        )}
           </div>
         )}
 
-        {section === "questions" && <ExtraQuestions chapter={ch.number} state={state} update={update} />}
+        {section === "questions" && (
+          <ExtraQuestions chapter={ch.number} state={state} update={update}
+            showOpen={show("extra")} showJre={show("jre")} />
+        )}
 
         <div className="chapter-nav">
           <button onClick={() => onSelectChapter(Math.max(1, ch.number - 1))} disabled={ch.number === 1}

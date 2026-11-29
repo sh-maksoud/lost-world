@@ -1,5 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import { translateToArabic } from "../utils/translate.js";
+import { CHAPTERS } from "../data/chapters.js";
+
+// ترجمة الفقرة من ترجمة الموقع، لعرض الكلمة داخل سياقها
+function paragraphArabic(ref) {
+  if (!ref) return "";
+  const [chapter, paragraph] = ref.split(".").map(Number);
+  return CHAPTERS.find((c) => c.number === chapter)?.paragraphs[paragraph - 1]?.ar || "";
+}
 
 // يحدد الكلمة الإنجليزية الموجودة تحت موضع الضغط
 function wordAtPoint(x, y) {
@@ -28,8 +36,6 @@ function wordAtPoint(x, y) {
   return null;
 }
 
-const cache = new Map();
-
 export default function WordTranslator({ speakText, update }) {
   const [popup, setPopup] = useState(null);
   const request = useRef(0);
@@ -37,7 +43,8 @@ export default function WordTranslator({ speakText, update }) {
   useEffect(() => {
     const onClick = async (e) => {
       if (e.target.closest(".word-popup")) return;
-      const word = e.target.closest(".en-text") && !window.getSelection()?.toString()
+      const textEl = e.target.closest(".en-text");
+      const word = textEl && !window.getSelection()?.toString()
         ? wordAtPoint(e.clientX, e.clientY)
         : null;
       const id = ++request.current;
@@ -45,16 +52,22 @@ export default function WordTranslator({ speakText, update }) {
         setPopup(null);
         return;
       }
+      const ref = textEl.dataset.ref;
+      // في النصف الأسفل من الشاشة تفتح النافذة فوق الكلمة حتى لا تخرج عن الشاشة
+      const above = e.clientY > window.innerHeight / 2;
       const base = {
         word,
-        left: Math.max(8, Math.min(e.clientX - 130, window.innerWidth - 268)),
-        top: e.clientY > window.innerHeight - 220 ? e.clientY - 180 : e.clientY + 18
+        paragraphAr: paragraphArabic(ref),
+        position: {
+          left: Math.max(8, Math.min(e.clientX - 130, window.innerWidth - 268)),
+          ...(above
+            ? { top: "auto", bottom: window.innerHeight - e.clientY + 18, maxHeight: e.clientY - 28 }
+            : { top: e.clientY + 18, bottom: "auto", maxHeight: window.innerHeight - e.clientY - 28 })
+        }
       };
-      const key = word.toLowerCase();
       setPopup({ ...base, status: "loading" });
       try {
-        const meaning = cache.get(key) || (await translateToArabic(word));
-        cache.set(key, meaning);
+        const meaning = await translateToArabic(word, ref);
         if (id === request.current) setPopup({ ...base, status: "done", meaning });
       } catch (err) {
         if (id === request.current) setPopup({ ...base, status: "error" });
@@ -82,13 +95,13 @@ export default function WordTranslator({ speakText, update }) {
       customWords: [
         { word: popup.word, meaningAr: popup.meaning },
         ...s.customWords.filter((w) => w.word.toLowerCase() !== popup.word.toLowerCase())
-      ].slice(0, 20)
+      ]
     }));
     setPopup((p) => p && { ...p, saved: true });
   };
 
   return (
-    <div className="word-popup" role="status" style={{ left: popup.left, top: popup.top }}>
+    <div className="word-popup" role="status" style={popup.position}>
       <div className="row-between">
         <strong className="en-ui">{popup.word}</strong>
         <button className="mini-btn" aria-label="إغلاق"
@@ -99,6 +112,12 @@ export default function WordTranslator({ speakText, update }) {
         {popup.status === "error" && "تعذرت الترجمة. تأكد من الاتصال بالإنترنت."}
         {popup.status === "done" && popup.meaning}
       </p>
+      {popup.paragraphAr && (
+        <details className="word-popup-context">
+          <summary>ترجمة الفقرة كاملة</summary>
+          <p>{popup.paragraphAr}</p>
+        </details>
+      )}
       <div className="toolbar">
         <button className="btn btn-sm btn-amber" onClick={() => speakText(popup.word)}>🔊 نطق</button>
         {popup.status === "done" && (

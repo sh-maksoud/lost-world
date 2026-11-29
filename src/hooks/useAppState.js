@@ -1,9 +1,19 @@
 import { useEffect, useState } from "react";
 
 const STORAGE_KEY = "lost_world_grade11_state_v1";
+const VISIT_KEY = "lost_world_visit";
+
+// الزيارة الجديدة تبدأ بالصفحة الرئيسية، وإعادة تحميل الصفحة تبقي الطالب في مكانه
+function isNewVisit() {
+  try {
+    return !sessionStorage.getItem(VISIT_KEY);
+  } catch {
+    return true;
+  }
+}
 
 const DEFAULT_STATE = {
-  activeMode: "chapters",
+  activeMode: "home",
   activeChapter: 1,
   showTranslationMode: "side-by-side", // "side-by-side" | "en-only" | "ar-only"
   showExplanation: true,
@@ -28,6 +38,7 @@ function loadState() {
         ...parsed,
         answers: parsed.answers || {},
         openModels: parsed.openModels || {},
+        ...(isNewVisit() ? { activeMode: "home" } : {}),
         customWords:
           Array.isArray(parsed.customWords) && parsed.customWords.length
             ? parsed.customWords
@@ -42,6 +53,14 @@ function loadState() {
 
 export function useAppState() {
   const [state, setState] = useState(loadState);
+
+  useEffect(() => {
+    try {
+      sessionStorage.setItem(VISIT_KEY, "1");
+    } catch (err) {
+      console.warn("Could not mark visit:", err);
+    }
+  }, []);
 
   useEffect(() => {
     try {

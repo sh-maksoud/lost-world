@@ -33,7 +33,7 @@ const CHARACTERS = [
 export default function AboutNovel() {
   return (
     <details className="panel author">
-      <summary className="section-title">Introduction & Characters — المقدمة والشخصيات</summary>
+      <summary className="section-title"><bdi dir="ltr">Introduction & Characters</bdi> — المقدمة والشخصيات</summary>
       <div className="stack author-body">
         <p className="en-ui"><strong>Introduction</strong></p>
         {INTRO.map(([en, ar]) => (
